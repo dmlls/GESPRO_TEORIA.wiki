@@ -1,4 +1,4 @@
-Somos el equipo de trabajo <identificador de grupo de teoría> de la Universidad de Burgos del Grado de Ingeniería Informática
+Somos el **equipo de trabajo B** de la Universidad de Burgos del Grado de Ingeniería Informática
 
 ** añadir foto del grupo **
 
