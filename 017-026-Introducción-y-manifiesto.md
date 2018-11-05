@@ -26,7 +26,7 @@ No superar 300 palabras
    2. Escalabilidad.
    3. Mejora continua.
    4. Un know-how propio.
-De 8 a 15 términos
+
 ### **Gonzalos**
 
 ## Diagrama conceptual
