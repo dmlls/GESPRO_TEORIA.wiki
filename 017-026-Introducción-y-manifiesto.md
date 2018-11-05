@@ -9,7 +9,7 @@ No superar 300 palabras
 - Gestión de proyectos predictiva
 - Gestión ágil
 De 8 a 15 términos
-**Murillo y Gonzalo**
+###**Gonzalos**
 
 ## Diagrama conceptual
 Utiliza alguna heramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
