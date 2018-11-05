@@ -6,7 +6,7 @@ Somos el **equipo de trabajo B** de la Universidad de Burgos del Grado de Ingeni
 
 ### Participantes
 - Diego Miguel Lozano ([@dmlls](https://github.com/dmlls)).
-
+- Gonzalo Murillo Montes([@gmm1002](https://github.com/gmm1002)).
 
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
 
