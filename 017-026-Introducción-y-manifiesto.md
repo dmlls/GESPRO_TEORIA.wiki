@@ -30,8 +30,7 @@ Consideramos la calidad externa como parte del alcance y la calidad interna como
 ### Duración del sprint
 A la hora de definir la duración de un Sprint se aconseja experimentar de tal manera que veamos el desarrollo en cualquier tipo de tiempo de definición.
 
-No superar 300 palabras
-**Pablo**
+
 
 ## Glosario de términos
 - **Crisis del software**: es la definición que engloba a todos aquellos problemas que salen a la luz durante el desarrollo de sistemas software, dando lugar a una serie de inconvenientes con su funcionamiento, retrasos en la entrega del proyecto o incluso excediendo los presupuestos.
