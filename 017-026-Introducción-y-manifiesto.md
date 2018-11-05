@@ -6,6 +6,29 @@ Definimos la pila como el corazón del Scrum, el lugar donde empieza todo, la li
 Además las pilas pueden incluir campos de historia o elementos adicionales como: categoría, componentes, solicitante y Bug tracking ID.
 ### Mantenimiento de pila
 El mantenimiento técnico de la pila no debería estar incluido en forma de historias puesto que los equipos están normalmente capacitados para resolver cuellos de botella.
+### Preparación para la planificación de Sprint
+Para considerarnos preparados debemos asegurarnos de:
+* La pila de producto existe.
+* Debe haber una Pila de Producto y un dueño de producto.
+* Todos los elementos de imporatncia deben tener ratios diferentes de importancia asignados.
+* El dueño del producto debe comprender cada historia y su por qué.
+* Incluimos como preparación el uso de Jira para almacenar la Pila y el uso de una herramienta de soporte a procesos ágiles.
+### Como hacer la planificación de Sprint
+Debemos producir:
+* Una meta de Sprint.
+* Una lista de miembros y su nivel de dedicación.
+* Una Pila de Sprint.
+* Una fecha concreta para la Demo del Sprint.
+* Un lugar y momento definidos para el Scrum Diario.
+Debemos tener en cuenta la coexistencia de 3 variables, impuestas las dos primeras por el dueño y la tercera por el equipo, respectivamente :
+·Alcance ·Importancia ·Estimación
+
+Por otro lado analizaremos una cuarta variable que tratamos de manera independiente: calidad.
+La calidad puede ser interna si nos referimos a todo lo percibido por el usuario, y externa si nos referimos a aquello que el usuario no percibe.
+Consideramos la calidad externa como parte del alcance y la calidad interna como algo indiscutible y que depende del equipo.
+
+### Duración del sprint
+A la hora de definir la duración de un Sprint se aconseja experimentar de tal manera que veamos el desarrollo en cualquier tipo de tiempo de definición.
 
 No superar 300 palabras
 **Pablo**
