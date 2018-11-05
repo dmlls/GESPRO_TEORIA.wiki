@@ -1,10 +1,10 @@
 ## Resumen de contenidos
 ### Pilas de producto
-## Introducción
+### Introducción
 Definimos la pila como el corazón del Scrum, el lugar donde empieza todo, la lista priorizada de requisitos, historias o funcionalidades. Está compuesta por ID, nombre, importancia, estimación inicial, tips sobre como probarlo y notas.
 
 Además las pilas pueden incluir campos de historia o elementos adicionales como: categoría, componentes, solicitante y Bug tracking ID.
-## Mantenimiento de pila
+### Mantenimiento de pila
 El mantenimiento técnico de la pila no debería estar incluido en forma de historias puesto que los equipos están normalmente capacitados para resolver cuellos de botella.
 
 No superar 300 palabras
