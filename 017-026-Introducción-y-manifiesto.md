@@ -13,8 +13,19 @@ No superar 300 palabras
     4. La respuesta al cambio, por encima del seguimiento de un plan.
 - **CMM-SW** (_Capability Maturity Model for SoftWare_): el modelo de madurez de capacidades destinado al software tiene como función evaluar los procesos que se ejecutan durante el desarrollo del software. Es la evolución del modelo CMM y el precursor del modelo CMMI. Esta es una de las metodologías que será suplantadas por los métodos ágiles.
 - **CMMI** (_Capability Maturity Model Integration_): modelo que supone una mejora y evaluación de procesos para el desarrollo, mantenimiento y operación de sistemas de software.
-- Gestión de proyectos predictiva:
-- Gestión ágil:
+- **Gestión de proyectos predictiva**: es una disciplina formal de gestión, basada en la planificación, ejecución y seguimiento a través de procesos sistemáticos y repetibles. Se basa en una serie de objetivos:
+   1. Se ejecuta en el tiempo planificado.
+   2. Sin desbordar el presupuesto estimado.
+   3. Satisfaciendo las necesidades del cliente
+      3.1 Realiza las funcionalidades que necesita.
+      3.2 Las realiza correctamente y sin errores.
+- **Gestión ágil**: es un enfoque iterativo para planificar y guiar los procesos del proyecto que se completan en pequeñas secciones llamadas iteraciones.
+- **Scrum Management**:es un modelo general de gestión de entornos de producción basados en rutinas, esto es, entornos en los que es más relevante el conocimiento tácito de las personas, que el explícito contenido en los procesos y la tecnología.
+- **Producción basada en procesos**: La calidad del resultado depende básicamente de la calidad de los procesos empleados en su producción. Para eso se debe logar:
+   1. Respetabilidad de resultados.
+   2. Escalabilidad.
+   3. Mejora continua.
+   4. Un know-how propio.
 De 8 a 15 términos
 ### **Gonzalos**
 
