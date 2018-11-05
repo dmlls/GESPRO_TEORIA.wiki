@@ -3,6 +3,11 @@ No superar 300 palabras
 **Pablo**
 
 ## Glosario de términos
+- Crisis del software
+- Ingeniería del Software
+- SWLEEBOK (o algo así)
+- Gestión de proyectos predictiva
+- Gestión ágil
 De 8 a 15 términos
 **Murillo y Gonzalo**
 
