@@ -1,6 +1,9 @@
 ## Resumen de contenidos
-### Pilas de producto
-### Introducción
+### El origen: la crisis del software
+### La tesis: ingeniería, gestión predictiva y procesos
+### La antítesis: agilidad
+### Conocimiento en evolución continua
+### La empresa como sistema
 Definimos la pila como el corazón del Scrum, el lugar donde empieza todo, la lista priorizada de requisitos, historias o funcionalidades. Está compuesta por ID, nombre, importancia, estimación inicial, tips sobre como probarlo y notas.
 
 Además las pilas pueden incluir campos de historia o elementos adicionales como: categoría, componentes, solicitante y Bug tracking ID.
