@@ -1,7 +1,7 @@
 Somos el **equipo de trabajo B** de la Universidad de Burgos del Grado de Ingeniería Informática
 
 ** añadir foto del grupo **
-
+👽 👰 🙀 💃 :neckbeard:  
 
 ### Participantes
 - Diego Miguel Lozano ([@dmlls](https://github.com/dmlls)). 👎 
