@@ -50,8 +50,8 @@ A la hora de definir la duración de un Sprint se aconseja experimentar de tal m
    1. Se ejecuta en el tiempo planificado.
    2. Sin desbordar el presupuesto estimado.
    3. Satisfaciendo las necesidades del cliente
-      3.1 Realiza las funcionalidades que necesita.
-      3.2 Las realiza correctamente y sin errores.
+      3.1. Realiza las funcionalidades que necesita.
+      3.2. Las realiza correctamente y sin errores.
 - **Gestión ágil**: es un enfoque iterativo para planificar y guiar los procesos del proyecto que se completan en pequeñas secciones llamadas iteraciones.
 - **Scrum Management**:es un modelo general de gestión de entornos de producción basados en rutinas, esto es, entornos en los que es más relevante el conocimiento tácito de las personas, que el explícito contenido en los procesos y la tecnología.
 - **Producción basada en procesos**: La calidad del resultado depende básicamente de la calidad de los procesos empleados en su producción. Para eso se debe logar:
