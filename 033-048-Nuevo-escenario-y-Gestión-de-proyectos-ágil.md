@@ -4,6 +4,12 @@ No superar 300 palabras
 
 ## Glosario de términos
 
+- Proyecto.
+- Operación.
+- Gestión de proyectos.
+- Gestión de proyectos predictiva.
+
+
 De 8 a 15 términos
 
 ## Diagrama conceptual
