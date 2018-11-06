@@ -1,17 +1,38 @@
 ## Resumen de contenidos
 ### El origen: la crisis del software
-Si hablamos de hardware, el incremento constante de capacidad de operación, la miniaturización, la reducción de costes para la producción y el avance de las comunicaciones entre sistemas  han producido desde los años 60 hasta ahora retardos, fallos, desbordes y errores en el software de los proyectos.
 ### La tesis: ingeniería, gestión predictiva y procesos
-Desde 1968 y gracias a esfuerzos por identificar problemas y mantener el software surgen tres áreas de conocimiento:
-* Ingeniería del software: permite aplicar un enfoque sistemático, disciplinado y cuantificable al desarrollo operación y mantenimiento del software
-* Gestión predictiva de proyectos: disciplina formal de gestión, basada en la planificación, ejecución y seguimiento a través de procesos sistemáticos y repetibles
-* Producción basada en procesos: busca la repetibilidad de resultados, la escalabilidad, la mejora contínua y un saber-como o know-how propio.
 ### La antítesis: agilidad
 ### Conocimiento en evolución continua
 ### La empresa como sistema
-### Reconsiderando: Personas, Procesos y Tecnología
-### Mapa desde el escenario visto desde Scrum Manager
-### Scrum Manager: agilidad flexible y sistémica
+Definimos la pila como el corazón del Scrum, el lugar donde empieza todo, la lista priorizada de requisitos, historias o funcionalidades. Está compuesta por ID, nombre, importancia, estimación inicial, tips sobre como probarlo y notas.
+
+Además las pilas pueden incluir campos de historia o elementos adicionales como: categoría, componentes, solicitante y Bug tracking ID.
+### Mantenimiento de pila
+El mantenimiento técnico de la pila no debería estar incluido en forma de historias puesto que los equipos están normalmente capacitados para resolver cuellos de botella.
+### Preparación para la planificación de Sprint
+Para considerarnos preparados debemos asegurarnos de:
+* La pila de producto existe.
+* Debe haber una Pila de Producto y un dueño de producto.
+* Todos los elementos de imporatncia deben tener ratios diferentes de importancia asignados.
+* El dueño del producto debe comprender cada historia y su por qué.
+* Incluimos como preparación el uso de Jira para almacenar la Pila y el uso de una herramienta de soporte a procesos ágiles.
+### Como hacer la planificación de Sprint
+Debemos producir:
+* Una meta de Sprint.
+* Una lista de miembros y su nivel de dedicación.
+* Una Pila de Sprint.
+* Una fecha concreta para la Demo del Sprint.
+* Un lugar y momento definidos para el Scrum Diario.
+Debemos tener en cuenta la coexistencia de 3 variables, impuestas las dos primeras por el dueño y la tercera por el equipo, respectivamente :
+·Alcance ·Importancia ·Estimación
+
+Por otro lado analizaremos una cuarta variable que tratamos de manera independiente: calidad.
+La calidad puede ser interna si nos referimos a todo lo percibido por el usuario, y externa si nos referimos a aquello que el usuario no percibe.
+Consideramos la calidad externa como parte del alcance y la calidad interna como algo indiscutible y que depende del equipo.
+
+### Duración del sprint
+A la hora de definir la duración de un Sprint se aconseja experimentar de tal manera que veamos el desarrollo en cualquier tipo de tiempo de definición.
+
 
 
 ## Glosario de términos
@@ -54,8 +75,13 @@ Añade 1 a 5 preguntas de texto abierto
 **Todo sobre agile**: [Agile](https://www.agilealliance.org/agile101/)
 
 **Recursos de agile** : [Recursos](https://www.agilealliance.org/resources/)
+
 **Glosario de términos de agile** : [Glosario](https://www.agilealliance.org/agile101/agile-glossary/)
+
 **Eventos y vídeos relacionados** : [Eventos](https://www.agilealliance.org/agile2018/)
+
 **Manifiesto ágil** : [Manifiesto ágil](http://agilemanifesto.org//agilemanifesto.org/)
+
 **Blog de agile** : [Blog](https://www.agilealliance.org/community/blog)
+
 **Vídeos de interés** : [Vídeos](https://www.agilealliance.org/resources/videos/)
