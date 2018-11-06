@@ -4,8 +4,8 @@ Somos el **equipo de trabajo B** de la Universidad de Burgos del Grado de Ingeni
 👽 👰 🙀 💃 :neckbeard:  
 
 ### Participantes
-- Diego Miguel Lozano ([@dmlls](https://github.com/dmlls)). 👎 
-- Gonzalo Murillo Montes ([@gmm1002](https://github.com/gmm1002)). 👍 
+- Diego Miguel Lozano ([@dmlls](https://github.com/dmlls)).  
+- Gonzalo Murillo Montes ([@gmm1002](https://github.com/gmm1002)). 
 - Pablo Seoane Fuente ([@psf1002](https://github.com/psf1002)).
 - Luis Albuerne Perez ([@lap0031](https://github.com/lap0031)).
 - Alberto Suárez Ruiz ([@asr1002](https://github.com/asr1002)).
