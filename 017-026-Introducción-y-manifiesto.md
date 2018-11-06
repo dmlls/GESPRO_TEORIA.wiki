@@ -72,7 +72,8 @@ Añade 1 a 5 preguntas de texto abierto
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 
-**Todo sobre agile** : [Agile](https://www.agilealliance.org/agile101/)
+**Todo sobre agile**: [Agile](https://www.agilealliance.org/agile101/)
+
 **Recursos de agile** : [Recursos](https://www.agilealliance.org/resources/)
 **Glosario de términos de agile** : [Glosario](https://www.agilealliance.org/agile101/agile-glossary/)
 **Eventos y vídeos relacionados** : [Eventos](https://www.agilealliance.org/agile2018/)
