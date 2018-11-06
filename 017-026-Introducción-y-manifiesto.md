@@ -67,8 +67,11 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 **Diego**
 
 ## Preguntas de comprensión
-Añade 1 a 5 preguntas de texto abierto
-**Luis**
+- ¿El modelo predictivo es el único posible?
+- ¿Los criterios para determinar el exito solo pueden ser el cumplimiento de fechas y costes?
+- ¿Cuál es la base del importante del manifiesto?
+- ¿A que nos referimos cuando hablamos de proyectos predictiva?
+
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 
