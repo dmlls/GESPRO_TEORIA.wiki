@@ -68,11 +68,11 @@ Añade 1 a 5 preguntas de texto abierto
 **Luis**
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
-**Todo sobre agile** : https://www.agilealliance.org/agile101/
-**Recursos de agile** : https://www.agilealliance.org/resources/
-**Glosario de términos de agile** : https://www.agilealliance.org/agile101/agile-glossary/
-**Eventos y vídeos relacionados** : https://www.agilealliance.org/agile2018/
-**Manifiesto ágil : http://agilemanifesto.org//agilemanifesto.org/
-**Blog de agile** : https://www.agilealliance.org/community/blog
-**Vídeos de interés** : https://www.agilealliance.org/resources/videos/
 
+**Todo sobre agile** : [Agile](https://www.agilealliance.org/agile101/)
+**Recursos de agile** : [Recursos](https://www.agilealliance.org/resources/)
+**Glosario de términos de agile** : [Glosario](https://www.agilealliance.org/agile101/agile-glossary/)
+**Eventos y vídeos relacionados** : [Eventos](https://www.agilealliance.org/agile2018/)
+**Manifiesto ágil : [Manifiesto ágil](http://agilemanifesto.org//agilemanifesto.org/)
+**Blog de agile** : [Blog](https://www.agilealliance.org/community/blog)
+**Vídeos de interés** : [Vídeos](https://www.agilealliance.org/resources/videos/)
