@@ -18,6 +18,6 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 
 ## Preguntas de comprensión
 
-Añade 1 a 5 preguntas de texto abierto
+¿Campos de scrum vs modelo clásico de desarrollo?
 
 ## Enlaces de interés de la página Agile Alliance
