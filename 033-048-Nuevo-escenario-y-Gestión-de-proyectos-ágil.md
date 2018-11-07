@@ -19,5 +19,8 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 ## Preguntas de comprensión
 
 ¿Campos de scrum vs modelo clásico de desarrollo?
+¿Características del campo scrum?
+¿Cuales son los objetivos de la gestión ágil?
+¿Cuales son las fases del ciclo de desarrollo ágil? 
 
 ## Enlaces de interés de la página Agile Alliance
