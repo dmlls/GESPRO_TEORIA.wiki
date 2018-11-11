@@ -6,21 +6,21 @@ No superar 300 palabras
 
 **Suárez (primeras 7 páginas):**
 
-* Ciclo de vida en cascada: el proyecto permite la división del mismo en diferentes fases secuenciales, las cuales pueden ser desarrolladas por diferentes equipos especializados.
+* **Ciclo de vida en cascada:** el proyecto permite la división del mismo en diferentes fases secuenciales, las cuales pueden ser desarrolladas por diferentes equipos especializados.
 
-* Gestión predictiva: permite desarrollar el trabajo a realizar, trabajando sobre una estimación, haciendo ésta de guía. Además, permite trabajar de forma modular, en fases, permitiendo asignar diferentes partes a diferentes equipos.
+* **Gestión predictiva:** permite desarrollar el trabajo a realizar, trabajando sobre una estimación, haciendo ésta de guía. Además, permite trabajar de forma modular, en fases, permitiendo asignar diferentes partes a diferentes equipos.
 
-* Modelo ágil de desarrollo: el proyecto está unificado, todo se realiza en un única fase, con un solo equipo que debe abarcar todas las tareas del mismo.
+* **Modelo ágil de desarrollo:** el proyecto está unificado, todo se realiza en un única fase, con un solo equipo que debe abarcar todas las tareas del mismo.
 
-* Fases de desarrollo solapadas: las fases del modelo clásico pasan a ser actividades, que, a diferencia de las primeras, son realizadas cuando se necesitan.
+* **Fases de desarrollo solapadas:** las fases del modelo clásico pasan a ser actividades, que, a diferencia de las primeras, son realizadas cuando se necesitan.
 
-* Incertidumbre: se trabaja directamente sobre la meta, sabiendo a dónde hay que llegar, pero no cómo.
+* **Incertidumbre:** se trabaja directamente sobre la meta, sabiendo a dónde hay que llegar, pero no cómo.
 
-* Auto-organización: los equipos cuya meta está fijada, pero su organización la llevan a cabo ellos mismos.
+* **Auto-organización:** los equipos cuya meta está fijada, pero su organización la llevan a cabo ellos mismos.
 
-* Control sutil: el control ejercido sobre el equipo es muy bajo, permitiendo la libertad de éstos, pero solo hasta cierto punto, estableciendo unas pautas básicas.
+* **Control sutil:** el control ejercido sobre el equipo es muy bajo, permitiendo la libertad de éstos, pero solo hasta cierto punto, estableciendo unas pautas básicas.
 
-* Difusión y transferencia del conocimiento: todos los equipos comparten sus conocimientos para un mejor trabajo general.
+* **Difusión y transferencia del conocimiento:** todos los equipos comparten sus conocimientos para un mejor trabajo general.
 
 **Luis (últimas 7 páginas):**
 
