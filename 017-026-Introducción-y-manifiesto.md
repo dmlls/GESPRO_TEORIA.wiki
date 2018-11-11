@@ -51,10 +51,7 @@ Scrum Manager es un modelo general de gestión de entornos de producción basado
    3. Mejora continua.
    4. Un know-how propio.
 
-### **Gonzalos**
-
 ## Diagrama conceptual
-Utiliza alguna heramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
 **Diego**
 
 ## Preguntas de comprensión
