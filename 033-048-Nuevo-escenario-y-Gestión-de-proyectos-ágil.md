@@ -10,8 +10,6 @@ No superar 300 palabras
 
 * Gestión predictiva: permite desarrollar el trabajo a realizar, trabajando sobre una estimación, haciendo ésta de guía. Además, permite trabajar de forma modular, en fases, permitiendo asignar diferentes partes a diferentes equipos.
 
-* Entorno tecnológico: el entorno tecnológico está en continuo avance y engloba a todo lo relacionado con el mundo de la tecnología, provocando que, como este mundo crece muy rápido, el entorno tecnológico sea muy inestable, provocando que los desarrolladores dejen en manos del tiempo el futuro desarrollo en cuánto a actualizaciones de este entorno se refieren.
-
 * Modelo ágil de desarrollo: el proyecto está unificado, todo se realiza en un única fase, con un solo equipo que debe abarcar todas las tareas del mismo.
 
 * Fases de desarrollo solapadas: las fases del modelo clásico pasan a ser actividades, que, a diferencia de las primeras, son realizadas cuando se necesitan.
