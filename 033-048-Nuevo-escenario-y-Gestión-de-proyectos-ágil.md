@@ -1,6 +1,10 @@
 ## Resumen de contenidos
 
-No superar 300 palabras
+Hasta los años 80, el ciclo de vida de los proyectos se basaba en el modelo casacada, y se daba gran importancia a la divisón y la especialización del trabajo. Esto cambió a partir de la publicación del artículo "The New New Product Development Guide" que marcó las principales diferencias con el desarrollo tradicional del producto: equipos multidisciplinares, solapamiento de fases, visión del resultado frente a requisitos detallados, etc. A estos nuevos entornos de producción los llamaron "campos de scrum", caracterizados por la incertidumbre, la auto-organización, el control sutil, la difusión del conocimiento y fases de desarrollo solapadas.
+
+Los escenarios en los que mueven las empresas actuales distan mucho de aquellos en los que se desarrollo la gestión de proyectos predictiva. Esto ha dado lugar a un nuevo paradigma de gestión: la gestión ágil. La gestión ágil se basa en la adaptación (visión, exploración y adaptación), en vez lugar de la anticipación (requisitos, diseño, planificación y seguimiento). Sus objetivos son el valor, la reducción del tiempo de desarrollo, la agilidad, la flexibilidad y la fiabilidad. Asimismo, se basa en los principios del manifiesto ágil y está comprendida por cinco fases: concepto, especulación, exploración, revisión y cierre. Existen implementaciones ágiles que abordan la gestión del proyecto. Entre ellas se encuentran: ASD, AUP, Crystal, DSDM y Scrum.
+
+
 
 ## Glosario de términos
 
