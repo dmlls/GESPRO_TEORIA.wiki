@@ -55,7 +55,11 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 
 - ¿Cuales son las fases del ciclo de desarrollo ágil? 
 
-## Enlaces de interés de la página Agile Alliance
+## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
+
+**Scrum según Agile Alliance:** [Scrum](https://www.agilealliance.org/glossary/scrum/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'scrum))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
+
+## Enlaces externos a Agile Alliance:
 
 **Todo lo referente a Scrum Manager:** [Scrum Manager](http://www.scrummanager.net/bok/index.php?title=Scrum_Manager_BoK)
 
