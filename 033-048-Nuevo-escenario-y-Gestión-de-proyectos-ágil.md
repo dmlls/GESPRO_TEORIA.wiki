@@ -1,6 +1,6 @@
 ## Resumen de contenidos
 
-Hasta los años 80, el ciclo de vida de los proyectos se basaba en el modelo casacada, y se daba gran importancia a la divisón y la especialización del trabajo. Esto cambió a partir de la publicación del artículo "The New New Product Development Game" que marcó las principales diferencias con el desarrollo tradicional del producto: equipos multidisciplinares, solapamiento de fases, visión del resultado frente a requisitos detallados, etc. A estos nuevos entornos de producción los llamaron "campos de scrum", caracterizados por la incertidumbre, la auto-organización, el control sutil, la difusión del conocimiento y fases de desarrollo solapadas.
+Hasta los años 80, el ciclo de vida de los proyectos se basaba en el modelo casacada, y se daba gran importancia a la divisón y la especialización del trabajo. Esto cambió a partir de la publicación del artículo "The New New Product Development Guide" que marcó las principales diferencias con el desarrollo tradicional del producto: equipos multidisciplinares, solapamiento de fases, visión del resultado frente a requisitos detallados, etc. A estos nuevos entornos de producción los llamaron "campos de scrum", caracterizados por la incertidumbre, la auto-organización, el control sutil, la difusión del conocimiento y fases de desarrollo solapadas.
 
 Los escenarios en los que mueven las empresas actuales distan mucho de aquellos en los que se desarrollo la gestión de proyectos predictiva. Esto ha dado lugar a un nuevo paradigma de gestión: la gestión ágil. La gestión ágil se basa en la adaptación (visión, exploración y adaptación), en vez lugar de la anticipación (requisitos, diseño, planificación y seguimiento). Sus objetivos son el valor, la reducción del tiempo de desarrollo, la agilidad, la flexibilidad y la fiabilidad. Asimismo, se basa en los principios del manifiesto ágil y está comprendida por cinco fases: concepto, especulación, exploración, revisión y cierre. Existen implementaciones ágiles que abordan la gestión del proyecto. Entre ellas se encuentran: ASD, AUP, Crystal, DSDM y Scrum.
 
@@ -28,7 +28,23 @@ Los escenarios en los que mueven las empresas actuales distan mucho de aquellos 
 
 **Luis (últimas 7 páginas):**
 
-De 8 a 15 términos
+**Valor:** La gestión ágil se necesita en los mercados rápidos.Su objetivo es dar el mayor valor posible al producto.
+
+**Reducción del tiempo de salida al mercado:** Este tiempo es un factor competitivo clave en determinados sectores.Las estrategias de la gestión ágil para producir resultados en menos tiempo que la gestión tradicional son:
+- Solapamiento de las fases de desarrollo.
+- Entrega temprana de las primeras partes del producto,
+
+**Agilidad:** Capacidad para producir partes completas del producto en periodos breves de tiempo
+
+**Flexibilidad:** Capacidad para adaptar la forma y el curso del desarrollo a las características del proyecto, y a la evolución de los requisitos.
+
+**AUP:** Agile Unified Process es una versión simplificada de Rational Unified Process, desarrollada por Scott Amber.
+
+**SCRUM:** Se basa en el principio ágil de desarrollo iterativo e incremental.
+
+**ASD:** Adaptive Software Development es el modelo de implementación de patrones ágiles para de- sarrollo de software, diseñado por Jim Highsmith, que materializa las fases de la gestión ágil 
+
+**DSDM:** es el acrónimo que dá nombre a un modelo de procesos para desarrollo de sistemas de software, concebido por el DSDM Consortium.
 
 ## Diagrama conceptual
 
@@ -45,10 +61,4 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 
 - ¿Cuales son las fases del ciclo de desarrollo ágil? 
 
-## Enlaces de interés:
-
-**The New New Product Development Game usando Scrum:** [The New New Product Development Game using Scrum](https://www.scrum.org/resources/blog/new-new-product-development-game-using-scrum)
-
-**Todo lo referente al Scrum Manager:** [ScrumManager.net](http://www.scrummanager.net/bok/index.php?title=Scrum_Manager_BoK)
-
-**Ciclo de vida de las metodologías ágiles:** [Ciclo de vida en cascada](https://www.viewnext.com/el-ciclo-de-vida-de-las-metodologias-agiles-de-desarrollo/)
+## Enlaces de interés de la página Agile Alliance
