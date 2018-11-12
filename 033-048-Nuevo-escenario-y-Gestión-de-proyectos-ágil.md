@@ -45,7 +45,9 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 
 - ¿Cuales son las fases del ciclo de desarrollo ágil? 
 
-## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
+## Enlaces de interés:
+
+[Agile Alliance](https://www.agilealliance.org/)
 
 **Manifiesto ágil** : [Manifiesto ágil](http://agilemanifesto.org//agilemanifesto.org/)
 
