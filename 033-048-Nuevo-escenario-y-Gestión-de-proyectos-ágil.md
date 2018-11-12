@@ -49,3 +49,4 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 
 **Manifiesto ágil** : [Manifiesto ágil](http://agilemanifesto.org//agilemanifesto.org/)
 
+**Todo lo referente al Scrum Manager** [ScrumManager.net](http://www.scrummanager.net/bok/index.php?title=Scrum_Manager_BoK)
