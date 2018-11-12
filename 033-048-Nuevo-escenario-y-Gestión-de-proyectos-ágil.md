@@ -28,23 +28,23 @@ Los escenarios en los que mueven las empresas actuales distan mucho de aquellos 
 
 **Luis (últimas 7 páginas):**
 
-**Valor:** La gestión ágil se necesita en los mercados rápidos.Su objetivo es dar el mayor valor posible al producto.
+* **Valor:** La gestión ágil se necesita en los mercados rápidos.Su objetivo es dar el mayor valor posible al producto.
 
-**Reducción del tiempo de salida al mercado:** Este tiempo es un factor competitivo clave en determinados sectores.Las estrategias de la gestión ágil para producir resultados en menos tiempo que la gestión tradicional son:
+* **Reducción del tiempo de salida al mercado:** Este tiempo es un factor competitivo clave en determinados sectores.Las estrategias de la gestión ágil para producir resultados en menos tiempo que la gestión tradicional son:
 - Solapamiento de las fases de desarrollo.
 - Entrega temprana de las primeras partes del producto,
 
-**Agilidad:** Capacidad para producir partes completas del producto en periodos breves de tiempo
+* **Agilidad:** Capacidad para producir partes completas del producto en periodos breves de tiempo
 
-**Flexibilidad:** Capacidad para adaptar la forma y el curso del desarrollo a las características del proyecto, y a la evolución de los requisitos.
+* **Flexibilidad:** Capacidad para adaptar la forma y el curso del desarrollo a las características del proyecto, y a la evolución de los requisitos.
 
-**AUP:** Agile Unified Process es una versión simplificada de Rational Unified Process, desarrollada por Scott Amber.
+* **AUP:** Agile Unified Process es una versión simplificada de Rational Unified Process, desarrollada por Scott Amber.
 
-**SCRUM:** Se basa en el principio ágil de desarrollo iterativo e incremental.
+* **SCRUM:** Se basa en el principio ágil de desarrollo iterativo e incremental.
 
-**ASD:** Adaptive Software Development es el modelo de implementación de patrones ágiles para de- sarrollo de software, diseñado por Jim Highsmith, que materializa las fases de la gestión ágil 
+* **ASD:** Adaptive Software Development es el modelo de implementación de patrones ágiles para de- sarrollo de software, diseñado por Jim Highsmith, que materializa las fases de la gestión ágil 
 
-**DSDM:** es el acrónimo que dá nombre a un modelo de procesos para desarrollo de sistemas de software, concebido por el DSDM Consortium.
+* **DSDM:** es el acrónimo que dá nombre a un modelo de procesos para desarrollo de sistemas de software, concebido por el DSDM Consortium.
 
 ## Diagrama conceptual
 
