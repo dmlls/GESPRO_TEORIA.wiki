@@ -20,10 +20,10 @@ La creación del término “método ágil” surge como alternativa a los méto
 Scrum Manager hace síntesis aprendiendo tanto de los aciertos como de los errores , siendo posible gracias al conocimiento aportado y en búsqueda de la mejora del trabajo
 
 #### La empresa como sistema
- áreas de la organización a gestionar:
-*Management
-*Proyecto
-*Producto
+Áreas de la organización a gestionar:
+* Management
+* Proyecto
+* Producto
 
 #### Reconsiderando: Personas, Procesos y Tecnología
 Procesos:  
