@@ -8,8 +8,6 @@ Los escenarios en los que mueven las empresas actuales distan mucho de aquellos 
 
 ## Glosario de términos
 
-**Suárez (primeras 7 páginas):**
-
 * **Ciclo de vida en cascada:** el proyecto permite la división del mismo en diferentes fases secuenciales, las cuales pueden ser desarrolladas por diferentes equipos especializados.
 
 * **Gestión predictiva:** permite desarrollar el trabajo a realizar, trabajando sobre una estimación, haciendo ésta de guía. Además, permite trabajar de forma modular, en fases, permitiendo asignar diferentes partes a diferentes equipos.
@@ -25,8 +23,6 @@ Los escenarios en los que mueven las empresas actuales distan mucho de aquellos 
 * **Control sutil:** el control ejercido sobre el equipo es muy bajo, permitiendo la libertad de éstos, pero solo hasta cierto punto, estableciendo unas pautas básicas.
 
 * **Difusión y transferencia del conocimiento:** todos los equipos comparten sus conocimientos para un mejor trabajo general.
-
-**Luis (últimas 7 páginas):**
 
 * **Valor:** La gestión ágil se necesita en los mercados rápidos.Su objetivo es dar el mayor valor posible al producto.
 
