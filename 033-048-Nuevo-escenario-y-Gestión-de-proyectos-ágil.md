@@ -47,6 +47,8 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 
 ## Enlaces de interés:
 
+**The New New Product Development Game usando Scrum:** [The New New Product Development Game using Scrum](https://www.scrum.org/resources/blog/new-new-product-development-game-using-scrum)
+
 **Todo lo referente al Scrum Manager:** [ScrumManager.net](http://www.scrummanager.net/bok/index.php?title=Scrum_Manager_BoK)
 
 **Ciclo de vida de las metodologías ágiles:** [Ciclo de vida en cascada](https://www.viewnext.com/el-ciclo-de-vida-de-las-metodologias-agiles-de-desarrollo/)
