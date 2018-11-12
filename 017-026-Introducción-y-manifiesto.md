@@ -1,7 +1,7 @@
 ## Resumen de contenidos
 #### El origen: la crisis del software
 Respecto al hardware, el incremento constante de capacidad de operación, la miniaturización, la reducción de costes para la producción y el avance de las comunicaciones entre sistemas  han producido desde los años 60 hasta ahora retardos, fallos, desbordes y errores en el software de los proyectos.
-### La tesis: ingeniería, gestión predictiva y procesos
+#### La tesis: ingeniería, gestión predictiva y procesos
 Desde 1968 y gracias a esfuerzos por identificar problemas y mantener el software surgen tres áreas de conocimiento:
 * Ingeniería del software: aplica un enfoque sistemático, disciplinado y cuantificable al desarrollo operación y mantenimiento del software
 * Gestión predictiva de proyectos: disciplina formal de gestión, basada en la planificación, ejecución y seguimiento a través de procesos sistemáticos y repetibles
