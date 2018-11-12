@@ -42,7 +42,7 @@ Los escenarios en los que mueven las empresas actuales distan mucho de aquellos 
 
 ## Diagrama conceptual
 
-Utiliza alguna heramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
+![](https://image.ibb.co/dREL5A/gestionagil.png)
 
 ## Preguntas de comprensión
 
