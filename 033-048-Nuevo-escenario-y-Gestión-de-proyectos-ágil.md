@@ -56,3 +56,12 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 - ¿Cuales son las fases del ciclo de desarrollo ágil? 
 
 ## Enlaces de interés de la página Agile Alliance
+
+**Todo lo referente a Scrum Manager:** [Scrum Manager](http://www.scrummanager.net/bok/index.php?title=Scrum_Manager_BoK)
+
+**Explicación del [campo de Scrum](http://www.scrummanager.net/bok/index.php/Campo_de_Scrum)**
+
+**[Ciclo de vida en cascada de las metodologías ágiles](https://www.viewnext.com/el-ciclo-de-vida-de-las-metodologias-agiles-de-desarrollo/)**
+
+**[El New New Product Developement Game usando Scrum](https://www.scrum.org/resources/blog/new-new-product-development-game-using-scrum)**
+
