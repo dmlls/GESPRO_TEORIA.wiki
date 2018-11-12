@@ -17,7 +17,7 @@ La creación del término “método ágil” surge como alternativa a los méto
 * Valorar más la respuesta al cambio que el seguimiento del plan.
 
 #### Conocimiento en evolución continua
-Scrum Manager hace síntesis aprendiendo tanto de los aciertos como de los errores , siendo posible gracias al conocimiento aportado y en búsqueda de la mejora del trabajo
+Scrum Manager hace síntesis aprendiendo tanto de los aciertos como de los errores , siendo posible gracias al conocimiento aportado y en búsqueda de la mejora del trabajo.
 
 #### La empresa como sistema
 Áreas de la organización a gestionar:
