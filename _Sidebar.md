@@ -2,3 +2,4 @@
 
 - [017-026 Introducción y manifiesto](https://github.com/dmlls/GESPRO_TEORIA/wiki/017-026-Introducci%C3%B3n-y-manifiesto)
 - [033-048 Nuevo escenario y Gestión de proyectos ágil](https://github.com/dmlls/GESPRO_TEORIA/wiki/033-048-Nuevo-escenario-y-Gesti%C3%B3n-de-proyectos-%C3%A1gil)
+- [050 055 Gestión de proyectos ¿formal o ágil?](https://github.com/dmlls/GESPRO_TEORIA/wiki/050-055-Gesti%C3%B3n-de-proyectos-%C2%BFformal-o-%C3%A1gil%3F)
