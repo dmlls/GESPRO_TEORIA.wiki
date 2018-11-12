@@ -52,7 +52,7 @@ Scrum Manager es un modelo general de gestión de entornos de producción basado
    4. Un know-how propio.
 
 ## Diagrama conceptual
-**Diego**
+
 
 ## Preguntas de comprensión
 - ¿El modelo predictivo es el único posible?
