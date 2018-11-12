@@ -21,8 +21,8 @@ Scrum Manager hace síntesis aprendiendo tanto de los aciertos como de los error
 *Producto
 ### Reconsiderando: Personas, Procesos y Tecnología
 Procesos:  
-* procesos → tienen el conocimiento clave y operan en sistemas de conocimiento explícito. 
-* rutinas → ayudan a las personas, que son quienes tienen el conocimiento clave. 
+* Procesos → tienen el conocimiento clave y operan en sistemas de conocimiento explícito. 
+* Rutinas → ayudan a las personas, que son quienes tienen el conocimiento clave. 
 Personas:
 * No son un único factor, están formadas por trabajo y conocimiento.
 ### Scrum Manager: agilidad flexible y sistémica
