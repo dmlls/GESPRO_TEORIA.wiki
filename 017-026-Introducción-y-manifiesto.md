@@ -1,32 +1,41 @@
 ## Resumen de contenidos
+
 #### El origen: la crisis del software
 Respecto al hardware, el incremento constante de capacidad de operación, la miniaturización, la reducción de costes para la producción y el avance de las comunicaciones entre sistemas  han producido desde los años 60 hasta ahora retardos, fallos, desbordes y errores en el software de los proyectos.
+
 #### La tesis: ingeniería, gestión predictiva y procesos
 Desde 1968 y gracias a esfuerzos por identificar problemas y mantener el software surgen tres áreas de conocimiento:
 * Ingeniería del software: aplica un enfoque sistemático, disciplinado y cuantificable al desarrollo operación y mantenimiento del software
 * Gestión predictiva de proyectos: disciplina formal de gestión, basada en la planificación, ejecución y seguimiento a través de procesos sistemáticos y repetibles
 * Producción basada en procesos: busca la repetibilidad de resultados, la escalabilidad, la mejora continua y un saber-como o know-how propio.
+
 #### La antítesis: agilidad
 La creación del término “método ágil” surge como alternativa a los métodos formales. Los principios sobre los que se basan estos nuevos métodos:
-*Valorar más a  individuos y su interacción que a procesos y herramientas .
-*Valorar más el software que funciona que la documentación exhaustiva. 
-*Valorar más la colaboración con el cliente que la negociación contractual. 
-*Valorar más la respuesta al cambio que el seguimiento del plan .
+* Valorar más a  individuos y su interacción que a procesos y herramientas .
+* Valorar más el software que funciona que la documentación exhaustiva. 
+* Valorar más la colaboración con el cliente que la negociación contractual. 
+* Valorar más la respuesta al cambio que el seguimiento del plan.
+
 #### Conocimiento en evolución continua
 Scrum Manager hace síntesis aprendiendo tanto de los aciertos como de los errores , siendo posible gracias al conocimiento aportado y en búsqueda de la mejora del trabajo
-### La empresa como sistema
+
+#### La empresa como sistema
  áreas de la organización a gestionar:
 *Management
 *Proyecto
 *Producto
+
 #### Reconsiderando: Personas, Procesos y Tecnología
 Procesos:  
 * Procesos → tienen el conocimiento clave y operan en sistemas de conocimiento explícito. 
 * Rutinas → ayudan a las personas, que son quienes tienen el conocimiento clave. 
 Personas:
 * No son un único factor, están formadas por trabajo y conocimiento.
-### Scrum Manager: agilidad flexible y sistémica
+
+#### Scrum Manager: agilidad flexible y sistémica
 Scrum Manager es un modelo general de gestión de entornos de producción basados en rutinas.
+
+
 ## Glosario de términos
 - **Crisis del software**: es la definición que engloba a todos aquellos problemas que salen a la luz durante el desarrollo de sistemas software, dando lugar a una serie de inconvenientes con su funcionamiento, retrasos en la entrega del proyecto o incluso excediendo los presupuestos.
 - **Ingeniería del Software**: especifica el cúmulo de conocimientos que se aplican en el estado inicial de un proyecto de tipo software, aplicando así un enfoque sistemático, disciplinado y cuantificable al desarrollo, operación y mantenimiento del software.
