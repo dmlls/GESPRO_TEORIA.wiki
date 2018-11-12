@@ -30,9 +30,7 @@ Los escenarios en los que mueven las empresas actuales distan mucho de aquellos 
 
 * **Valor:** La gestión ágil se necesita en los mercados rápidos.Su objetivo es dar el mayor valor posible al producto.
 
-* **Reducción del tiempo de salida al mercado:** Este tiempo es un factor competitivo clave en determinados sectores.Las estrategias de la gestión ágil para producir resultados en menos tiempo que la gestión tradicional son:
-     -Solapamiento de las fases de desarrollo.
-     -Entrega temprana de las primeras partes del producto,
+* **Reducción del tiempo de salida al mercado:** Este tiempo es un factor competitivo clave en determinados sectores.
 
 * **Agilidad:** Capacidad para producir partes completas del producto en periodos breves de tiempo
 
