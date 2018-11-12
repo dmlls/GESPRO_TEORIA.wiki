@@ -63,7 +63,7 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 
 **Todo lo referente a Scrum Manager:** [Scrum Manager](http://www.scrummanager.net/bok/index.php?title=Scrum_Manager_BoK)
 
-**Explicación del [campo de Scrum](http://www.scrummanager.net/bok/index.php/Campo_de_Scrum)**
+**Explicación del** [campo de Scrum](http://www.scrummanager.net/bok/index.php/Campo_de_Scrum)
 
 [Ciclo de vida en cascada de las metodologías ágiles](https://www.viewnext.com/el-ciclo-de-vida-de-las-metodologias-agiles-de-desarrollo/)
 
