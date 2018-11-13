@@ -35,7 +35,18 @@ Para elegir el estilo de gestión que más nos beneficia hay que tener en cuenta
 
 
 ## Glosario de términos
-DIEGO Y PABLO
+DIEGO 
+
+PABLO
+* **Gestión predictiva**: modelo construido y especializado en garantizar el cumplimiento de planes.
+* **Gestión adaptable**: modelo construido y especializado en dar el mayor posible al producto.
+* **Estabilidad de requisitos**: Variación de la descripción de los requisitos durante el desarrollo del proyecto.
+* **Rigidez del producto**: Facilidad para la modificación del producto.
+* **Coste de prototipado**: valor del prototipo que puede aumentar según éste ee va desarrollando.
+* **Cricitidad del sistema**: Severidad del impacto de un fallo del sistema, degradación del mismo, o de su no cumplimiento con los requisitos u objetivos.
+* **Nivel profesional**: característica relevante de la organización para facilitar la elección del modelo de gestión en función del tipo de formación del equipo de trabajo.
+* **Cultura organizativa**: característica relevante de la organización para facilitar la elección del modelo de gestión en función del tipo de cultura de organización.
+* **Entorno de desarrollo**: característica relevante de la organización para facilitar la elección del modelo de gestión en función de los procesos o las personas.
 
 ## Diagrama conceptual
 LUIS
