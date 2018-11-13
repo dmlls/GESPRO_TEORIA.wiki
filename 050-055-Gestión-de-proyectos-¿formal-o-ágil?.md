@@ -37,7 +37,7 @@ Para elegir el estilo de gestión que más nos beneficia hay que tener en cuenta
 
 ## Glosario de términos
 
-* **Maleabilidad del producto**: capacidad del producto de ser modificada su funcionalidad una vez desarrollado.
+* **Maleabilidad del producto**: capacidad del producto para ser modificada su funcionalidad una vez desarrollado.
 * **Gestión predictiva**: modelo construido y especializado en garantizar el cumplimiento de planes.
 * **Gestión adaptable**: modelo construido y especializado en dar el mayor posible al producto.
 * **Estabilidad de requisitos**: Variación de la descripción de los requisitos durante el desarrollo del proyecto.
