@@ -50,6 +50,7 @@ Para elegir el estilo de gestión que más nos beneficia hay que tener en cuenta
 
 ## Diagrama conceptual
 
+![](https://github.com/dmlls/GESPRO_TEORIA/blob/master/Captura%20de%20pantalla%202018-11-13%20a%20las%2012.58.01.png)
 
 ## Preguntas de comprensión
 SUAREZ (hay que responderlas también)
