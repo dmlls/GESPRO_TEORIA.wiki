@@ -3,7 +3,7 @@ Somos el **equipo de trabajo B** de la Universidad de Burgos del Grado de Ingeni
 
 ![](https://github.com/dmlls/GESPRO_TEORIA/blob/master/IMG_20181112_122223.jpg)
 
-👽 👰 🙀 💃 :neckbeard:  
+👽 👰 🙀 💃 :neckbeard:  💯 
 
 ### Participantes
 - Diego Miguel Lozano ([@dmlls](https://github.com/dmlls)).  
