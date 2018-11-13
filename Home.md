@@ -1,4 +1,6 @@
-Somos el **equipo de trabajo B** de la Universidad de Burgos del Grado de Ingeniería Informática
+Somos el **equipo de trabajo B** de la Universidad de Burgos del Grado de Ingeniería Informática.
+
+
 ![](https://github.com/dmlls/GESPRO_TEORIA/blob/master/IMG_20181112_122223.jpg)
 
 👽 👰 🙀 💃 :neckbeard:  
