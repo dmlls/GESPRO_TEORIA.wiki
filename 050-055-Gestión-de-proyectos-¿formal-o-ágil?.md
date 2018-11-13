@@ -2,7 +2,7 @@
 
 Al surgir una nueva forma de gestionar proyectos se hizo necesario otorgar a cada una un apellido surgiendo la gestión predictiva y gestión adaptable.
 
-La gestión predictiva tiene dos características, es universal y de carácter predictivos, y se basa en:
+La gestión predictiva tiene dos características, es universal y de carácter predictivo, y se basa en:
 
 -Todos los proyectos mantienen características y comportamientos regulares.
 
