@@ -25,16 +25,20 @@ LUIS(2 últimas páginas):
 * **Planificación del sprint:** Jornada de trabajo previa al inicio de cada sprint en la que se determina cuál va a ser el trabajo y los objetivos que se deben conseguir en la iteración.
 
 * **Seguimiento del sprint:** Breve revisión diaria, en la que cada miembro describe tres cuestiones:
-1.- El trabajo que realizó el día anterior.
-2.- El que tiene previsto realizar.
-3.- Cosas que puede necesitar o impedi- mentos que deben suprimirse para realizar el trabajo.
+1. El trabajo que realizó el día anterior.
+1. El que tiene previsto realizar.
+1. Cosas que puede necesitar o impedimentos que deben suprimirse para realizar el trabajo.
 
 * **Revisión del sprint:** Análisis y revisión del incremento generado.
 
 * **Los roles:**
 Todas las personas que intervienen, o tienen relación directa o indirecta con el proyecto, se clasifican en dos grupos: comprometidos e implicados.
 
+* **Pila del producto:** (product backlog) lista de requisitos de usuario que a partir de la visión inicial del producto crece y evoluciona durante el desarrollo.
 
+* **Pila del sprint:**(sprint backlog) lista de los trabajos que debe realizar el equipo durante el sprint para generar el incremento previsto.
+
+* **Incremento:** Resultado de cada sprint.
 
 ## Diagrama conceptual
 PABLO
