@@ -47,6 +47,7 @@ PABLO
 
 ## Preguntas de comprensión
 - **Dentro de la metodología SCRUM, ¿cómo se lleva a cabo la revisión de las iteraciones?**
+
 La revisión de las iteraciones se realiza cada vez que finaliza una iteración (sprint). Además, en esta revisión participan todas las personas implicadas en el proyecto. 
 
 
