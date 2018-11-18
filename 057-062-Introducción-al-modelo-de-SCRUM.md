@@ -1,5 +1,8 @@
 ## Resumen de contenidos
-MIGUEL
+Scrum es un marco para la ejecución de prácticas ágiles en el desarrollo de proyectos que nace a mediados de los 80 y se emplea en entornos que trabajan con requisitos inestables y que requieren rapidez y flexibilidad. Es un modo de desarrollo adaptable, orientado a las personas más que a los procesos y emplea el modelo de construcción incremental basado en iteraciones y revisiones.
+A partir del concepto o visión del producto, lo construye de forma incremental a través de iteraciones breves que comprenden fases de especulación–exploración y revisión, llamadas sprints que se repiten de forma continua hasta que el cliente da por cerrado el producto.
+Scrum controla de forma empírica y adaptable la evolución del proyecto, a través de revisión de las iteraciones, desarrollo incremental, desarrollo evolutivo, auto-organización, colaboración y visión general del proceso.
+Scrum incluye reuniones que planifican el sprint cuando éste empieza, reuniones diarias en las que el equipo hace un seguimiento del sprint y otra reunión de revisión del sprint al finalizarlo. Los elementos principales son la pila del producto y la del sprint, y el incremento. Los integrantes se distribuyen en roles de comprometidos o implicados y los valores que hacen posible los campos scrum son la autonomía, el respeto en el equipo, la responsabilidad y auto-disciplina, el foco en la tarea y la información, transparencia y visibilidad.
 ## Glosario de términos
 SUAREZ
 LUIS
