@@ -4,8 +4,23 @@ A partir del concepto o visión del producto, lo construye de forma incremental 
 Scrum controla de forma empírica y adaptable la evolución del proyecto, a través de revisión de las iteraciones, desarrollo incremental, desarrollo evolutivo, auto-organización, colaboración y visión general del proceso.
 Scrum incluye reuniones que planifican el sprint cuando éste empieza, reuniones diarias en las que el equipo hace un seguimiento del sprint y otra reunión de revisión del sprint al finalizarlo. Los elementos principales son la pila del producto y la del sprint, y el incremento. Los integrantes se distribuyen en roles de comprometidos o implicados y los valores que hacen posible los campos scrum son la autonomía, el respeto en el equipo, la responsabilidad y auto-disciplina, el foco en la tarea y la información, transparencia y visibilidad.
 ## Glosario de términos
-SUAREZ
-LUIS
+SUAREZ(2 primeras páginas):
+
+**Scrum:** Se trata de una metodología ágil muy simple, que permite el desarrollo de proyectos y que se basa en la propia adaptabilidad que se tiene sobre la circunstancias que surgen durante el desarrollo del proyecto.
+
+**Principios estructurales del desarrollo ágil:** se basan en las necesidades del cliente y, a través de ellas, se crean productos de una forma incremental a través de iteraciones.
+
+**Revisión de las iteraciones:** se revisan las iteraciones una vez finalizadas, involucrando a todos los miembros del proyecto.
+
+**Desarrollo incremental:** Una vez finalizadas las iteraciones, disponemos de una parte del producto que se puede manipular, ejecutar y operar.
+
+**Desarrollo evolutivo:** el diseño y la arquitectura final se generan mientras se desarrolla el proyecto de forma evolutiva.
+
+**Auto-organización:** los equipos son auto-organizados, lo que hace que puedan tomar decisiones de forma autónoma.
+
+**Colaboración:** para que la auto-organización surga efecto, los miembros del equipo deben mostrar colaboración, y ofrecer lo que puedan según sus capacidades.
+
+LUIS(2 últimas páginas):
 ## Diagrama conceptual
 PABLO
 ## Preguntas de comprensión
