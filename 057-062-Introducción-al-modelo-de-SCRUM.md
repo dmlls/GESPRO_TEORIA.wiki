@@ -21,6 +21,21 @@ SUAREZ(2 primeras páginas):
 **Colaboración:** para que la auto-organización surga efecto, los miembros del equipo deben mostrar colaboración, y ofrecer lo que puedan según sus capacidades.
 
 LUIS(2 últimas páginas):
+
+* **Planificación del sprint:** Jornada de trabajo previa al inicio de cada sprint en la que se determina cuál va a ser el trabajo y los objetivos que se deben conseguir en la iteración.
+
+* ** Seguimiento del sprint:** Breve revisión diaria, en la que cada miembro describe tres cuestiones:
+1.- El trabajo que realizó el día anterior.
+2.- El que tiene previsto realizar.
+3.- Cosas que puede necesitar o impedi- mentos que deben suprimirse para realizar el trabajo.
+
+* **Revisión del sprint:** Análisis y revisión del incremento generado.
+
+* ** Los roles:**
+Todas las personas que intervienen, o tienen relación directa o indirecta con el proyecto, se clasifican en dos grupos: comprometidos e implicados.
+
+
+
 ## Diagrama conceptual
 PABLO
 ## Preguntas de comprensión
