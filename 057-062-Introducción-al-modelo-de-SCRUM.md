@@ -43,8 +43,13 @@ Todas las personas que intervienen, o tienen relación directa o indirecta con e
 
 ## Diagrama conceptual
 PABLO
+
+
 ## Preguntas de comprensión
-DIEGO
+- **Dentro de la metodología SCRUM, ¿cómo se lleva a cabo la revisión de las iteraciones?**
+La revisión de las iteraciones se realiza cada vez que finaliza una iteración (sprint). Además, en esta revisión participan todas las personas implicadas en el proyecto. 
+
+
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 [¿Qué es Scrum?](https://www.agilealliance.org/glossary/scrum/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'scrum))~searchTerm~'~sort~false~sortDirection~'asc~page~1) )
 
