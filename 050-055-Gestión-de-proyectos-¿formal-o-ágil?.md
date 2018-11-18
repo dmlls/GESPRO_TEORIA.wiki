@@ -53,7 +53,12 @@ Para elegir el estilo de gestión que más nos beneficia hay que tener en cuenta
 ![](https://github.com/dmlls/GESPRO_TEORIA/blob/master/Captura%20de%20pantalla%202018-11-13%20a%20las%2012.58.01.png)
 
 ## Preguntas de comprensión
-SUAREZ (hay que responderlas también)
+
+* ¿Ágil, clásica, predictiva …?
+* ¿Hay otras premisas?
+* Características de la gestión de proyectos predictiva
+* ¿Cuándo y por qué emplear uno u otro estilo de gestión?
+
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 GONI
 
