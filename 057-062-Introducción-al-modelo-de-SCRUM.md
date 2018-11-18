@@ -46,8 +46,13 @@ PABLO
 
 
 ## Preguntas de comprensión
-- **Dentro de la metodología SCRUM, ¿cómo se lleva a cabo la revisión de las iteraciones?**
--- La revisión de las iteraciones se realiza cada vez que finaliza una iteración (sprint). Además, en esta revisión participan todas las personas implicadas en el proyecto. 
+- **Dentro de la metodología SCRUM, ¿cómo se lleva a cabo la revisión de las iteraciones?** La revisión de las iteraciones se realiza cada vez que finaliza una iteración (sprint). Además, en esta revisión participan todas las personas implicadas en el proyecto.
+
+- **¿Qué tres partes conforman las reuniones en SCRUM?** Planificación, seguimiento y revisión del sprint.
+
+- **¿Qué diferencia hay entre la *pila del producto* y la *pila del sprint*?** La primera es una lista de requisitos de usuario que irá creciendo y evolucionando a lo largo del proyecto, mientras que la segunda es una lista de los trabajos que debe realizar el equipo durante el sprint para generar el incremento previsto.
+
+- **¿Qué dos tipos de roles podemos identificar según SCRUM?** Comprometidos e implicados.
 
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
