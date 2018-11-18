@@ -40,6 +40,7 @@ Todas las personas que intervienen, o tienen relación directa o indirecta con e
 
 * **Incremento:** Resultado de cada sprint.
 
+
 ## Diagrama conceptual
 PABLO
 ## Preguntas de comprensión
