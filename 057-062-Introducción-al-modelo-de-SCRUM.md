@@ -4,7 +4,6 @@ A partir del concepto o visión del producto, lo construye de forma incremental 
 Scrum controla de forma empírica y adaptable la evolución del proyecto, a través de revisión de las iteraciones, desarrollo incremental, desarrollo evolutivo, auto-organización, colaboración y visión general del proceso.
 Scrum incluye reuniones que planifican el sprint cuando éste empieza, reuniones diarias en las que el equipo hace un seguimiento del sprint y otra reunión de revisión del sprint al finalizarlo. Los elementos principales son la pila del producto y la del sprint, y el incremento. Los integrantes se distribuyen en roles de comprometidos o implicados y los valores que hacen posible los campos scrum son la autonomía, el respeto en el equipo, la responsabilidad y auto-disciplina, el foco en la tarea y la información, transparencia y visibilidad.
 ## Glosario de términos
-SUAREZ(2 primeras páginas):
 
 **Scrum:** Se trata de una metodología ágil muy simple, que permite el desarrollo de proyectos y que se basa en la propia adaptabilidad que se tiene sobre la circunstancias que surgen durante el desarrollo del proyecto.
 
@@ -19,8 +18,6 @@ SUAREZ(2 primeras páginas):
 **Auto-organización:** los equipos son auto-organizados, lo que hace que puedan tomar decisiones de forma autónoma.
 
 **Colaboración:** para que la auto-organización surga efecto, los miembros del equipo deben mostrar colaboración, y ofrecer lo que puedan según sus capacidades.
-
-LUIS(2 últimas páginas):
 
 * **Planificación del sprint:** Jornada de trabajo previa al inicio de cada sprint en la que se determina cuál va a ser el trabajo y los objetivos que se deben conseguir en la iteración.
 
