@@ -27,8 +27,8 @@ Scrum Manager hace síntesis aprendiendo tanto de los aciertos como de los error
 
 #### Reconsiderando: Personas, Procesos y Tecnología
 Procesos:  
-* Procesos → tienen el conocimiento clave y operan en sistemas de conocimiento explícito. 
-* Rutinas → ayudan a las personas, que son quienes tienen el conocimiento clave. 
+* Procesos: tienen el conocimiento clave y operan en sistemas de conocimiento explícito. 
+* Rutinas: ayudan a las personas, que son quienes tienen el conocimiento clave. 
 Personas:
 * No son un único factor, están formadas por trabajo y conocimiento.
 
@@ -54,7 +54,7 @@ Scrum Manager es un modelo general de gestión de entornos de producción basado
        1. Realiza las funcionalidades que necesita.
        2. Las realiza correctamente y sin errores.
 - **Gestión ágil**: es un enfoque iterativo para planificar y guiar los procesos del proyecto que se completan en pequeñas secciones llamadas iteraciones.
-- **Scrum Management**:es un modelo general de gestión de entornos de producción basados en rutinas, esto es, entornos en los que es más relevante el conocimiento tácito de las personas, que el explícito contenido en los procesos y la tecnología.
+- **Scrum Management**: es un modelo general de gestión de entornos de producción basados en rutinas, esto es, entornos en los que es más relevante el conocimiento tácito de las personas, que el explícito contenido en los procesos y la tecnología.
 - **Producción basada en procesos**: La calidad del resultado depende básicamente de la calidad de los procesos empleados en su producción. Para eso se debe logar:
    1. Respetabilidad de resultados.
    2. Escalabilidad.
