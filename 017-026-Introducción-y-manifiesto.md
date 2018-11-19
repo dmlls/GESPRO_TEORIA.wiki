@@ -73,16 +73,16 @@ Scrum Manager es un modelo general de gestión de entornos de producción basado
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 
-**Todo sobre agile**: [Agile](https://www.agilealliance.org/agile101/)
+- [Todo sobre agile.](https://www.agilealliance.org/agile101/)
 
-**Recursos de agile** : [Recursos](https://www.agilealliance.org/resources/)
+- [Recursos de agile.](https://www.agilealliance.org/resources/)
 
-**Glosario de términos de agile** : [Glosario](https://www.agilealliance.org/agile101/agile-glossary/)
+- [Glosario de términos de agile.](https://www.agilealliance.org/agile101/agile-glossary/)
 
-**Eventos y vídeos relacionados** : [Eventos](https://www.agilealliance.org/agile2018/)
+- [Eventos y vídeos relacionados.](https://www.agilealliance.org/agile2018/)
 
-**Manifiesto ágil** : [Manifiesto ágil](http://agilemanifesto.org//agilemanifesto.org/)
+- [Manifiesto ágil.](http://agilemanifesto.org//agilemanifesto.org/)
 
-**Blog de agile** : [Blog](https://www.agilealliance.org/community/blog)
+- [Blog de agile.](https://www.agilealliance.org/community/blog)
 
-**Vídeos de interés** : [Vídeos](https://www.agilealliance.org/resources/videos/)
+- [Vídeos de interés.](https://www.agilealliance.org/resources/videos/)
