@@ -12,6 +12,14 @@ No superar 300 palabras
 
 * **Auto-Organización:** método utilizado en la gestión de proyectos ágil donde un equipo es dirigido y organizado por sus propios miembros, para alcanzar los objetivos completamente, dentro de las limitaciones del entorno.
 
+* **Product Owner:** encargado de tomar las decisiones del cliente con una priorización clara de los objetivos a conseguir, con el propósito de maximizar el valor del trabajo que lleva a cabo el equipo.
+
+* **Pila de producto:** sirve para listar las características o funcionalidades del software a desarrollar, para priorizarlas de acuerdo a las necesidades del área de negocio.
+
+* **grupo de trabajo:** es un conjunto de personas que realizan un trabajo, con una asignación específica de tareas, responsabilidades y siguiendo un proceso o pautas de ejecución.
+
+* **Los operarios de una cadena:** forman un grupo de trabajo aunque tienen un jefe común, y trabajan en la misma organización, cada uno responde por su trabajo.
+
 ## Diagrama conceptual
 SUÁREZ
 
