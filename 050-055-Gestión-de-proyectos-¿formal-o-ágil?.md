@@ -63,8 +63,13 @@ Para elegir el estilo de gestión que más nos beneficia hay que tener en cuenta
 * ¿Cuándo y por qué emplear uno u otro estilo de gestión?
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
-GONI
 
+- [Características de las organizaciones ágiles](https://www.agilealliance.org/characteristics-of-agile-organizations/)
+
+- [Gestión tradicional](https://www.agilealliance.org/resources/sessions/traditional-management-meets-21st-century/)
 
 ## Enlaces externos a Agile Alliance:
 
+- [¿Gestión de proyectos ágil o tradicional?](https://www.webyempresas.com/gestion-de-proyectos-agil-o-tradicional/)
+
+- [El lado humano de la Agilidad](https://www.agilealliance.org/resources/books/human-side-agile-help-team-deliver/)
