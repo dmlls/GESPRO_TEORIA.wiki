@@ -31,5 +31,14 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 SEO
 Añade 1 a 5 preguntas de texto abierto
 
-## Enlaces de interés de la página Agile Alliance
-DIEGO
+## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
+
+- [Características de las organizaciones ágiles](https://www.agilealliance.org/characteristics-of-agile-organizations/)
+
+- [Gestión tradicional](https://www.agilealliance.org/resources/sessions/traditional-management-meets-21st-century/)
+
+## Enlaces externos a Agile Alliance:
+
+- [¿Gestión de proyectos ágil o tradicional?](https://www.webyempresas.com/gestion-de-proyectos-agil-o-tradicional/)
+
+- [El lado humano de la Agilidad](https://www.agilealliance.org/resources/books/human-side-agile-help-team-deliver/)
