@@ -33,12 +33,14 @@ Añade 1 a 5 preguntas de texto abierto
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 
-- [Características de las organizaciones ágiles](https://www.agilealliance.org/characteristics-of-agile-organizations/)
+- [¿Qué es un *Scrum Master*?](https://www.agilealliance.org/glossary/scrum-master/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'scrum*20master))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
 
-- [Gestión tradicional](https://www.agilealliance.org/resources/sessions/traditional-management-meets-21st-century/)
+- [¿Qué es un *Product Owner*?](https://www.agilealliance.org/glossary/product-owner/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'product*20owner~'product*20ownership))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
+
+- [¿Qué entendemos por Equipo Ágil?](https://www.agilealliance.org/glossary/team/)
 
 ## Enlaces externos a Agile Alliance:
 
-- [¿Gestión de proyectos ágil o tradicional?](https://www.webyempresas.com/gestion-de-proyectos-agil-o-tradicional/)
+- [Principales roles de la metodología ágil Scrum.](https://www.obs-edu.com/es/blog-project-management/scrum/principales-roles-de-la-metodologia-agil-scrum)
 
-- [El lado humano de la Agilidad](https://www.agilealliance.org/resources/books/human-side-agile-help-team-deliver/)
+- [Scrum: roles y responsabilidades.](https://www2.deloitte.com/es/es/pages/technology/articles/roles-y-responsabilidades-scrum.html)
