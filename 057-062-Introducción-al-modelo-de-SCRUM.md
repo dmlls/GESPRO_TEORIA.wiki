@@ -49,7 +49,7 @@ PABLO
 
 - **¿Qué diferencia hay entre la *pila del producto* y la *pila del sprint*?** La primera es una lista de requisitos de usuario que irá creciendo y evolucionando a lo largo del proyecto, mientras que la segunda es una lista de los trabajos que debe realizar el equipo durante el sprint para generar el incremento previsto.
 
-- **¿Qué dos tipos de roles podemos identificar según SCRUM?** Comprometidos e implicados.
+- **¿En qué dos grandes grupos podemos dividir los roles según SCRUM?** Comprometidos e implicados.
 
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
