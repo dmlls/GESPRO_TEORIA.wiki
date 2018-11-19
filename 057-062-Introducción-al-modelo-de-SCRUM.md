@@ -6,19 +6,19 @@ Scrum incluye reuniones que planifican el sprint cuando éste empieza, reuniones
 
 ## Glosario de términos
 
-**Scrum:** se trata de una metodología ágil muy simple, que permite el desarrollo de proyectos y que se basa en la propia adaptabilidad que se tiene sobre la circunstancias que surgen durante el desarrollo del proyecto.
+* **Scrum:** se trata de una metodología ágil muy simple, que permite el desarrollo de proyectos y que se basa en la propia adaptabilidad que se tiene sobre la circunstancias que surgen durante el desarrollo del proyecto.
 
-**Principios estructurales del desarrollo ágil:** se basan en las necesidades del cliente y, a través de ellas, se crean productos de una forma incremental a través de iteraciones.
+* **Principios estructurales del desarrollo ágil:** se basan en las necesidades del cliente y, a través de ellas, se crean productos de una forma incremental a través de iteraciones.
 
-**Revisión de las iteraciones:** se revisan las iteraciones una vez finalizadas, involucrando a todos los miembros del proyecto.
+* **Revisión de las iteraciones:** se revisan las iteraciones una vez finalizadas, involucrando a todos los miembros del proyecto.
 
-**Desarrollo incremental:** una vez finalizadas las iteraciones, disponemos de una parte del producto que se puede manipular, ejecutar y operar.
+* **Desarrollo incremental:** una vez finalizadas las iteraciones, disponemos de una parte del producto que se puede manipular, ejecutar y operar.
 
-**Desarrollo evolutivo:** el diseño y la arquitectura final se generan mientras se desarrolla el proyecto de forma evolutiva.
+* **Desarrollo evolutivo:** el diseño y la arquitectura final se generan mientras se desarrolla el proyecto de forma evolutiva.
 
-**Auto-organización:** los equipos son auto-organizados, lo que hace que puedan tomar decisiones de forma autónoma.
+* **Auto-organización:** los equipos son auto-organizados, lo que hace que puedan tomar decisiones de forma autónoma.
 
-**Colaboración:** para que la auto-organización surga efecto, los miembros del equipo deben mostrar colaboración, y ofrecer lo que puedan según sus capacidades.
+* **Colaboración:** para que la auto-organización surga efecto, los miembros del equipo deben mostrar colaboración, y ofrecer lo que puedan según sus capacidades.
 
 * **Planificación del sprint:** jornada de trabajo previa al inicio de cada sprint en la que se determina cuál va a ser el trabajo y los objetivos que se deben conseguir en la iteración.
 
