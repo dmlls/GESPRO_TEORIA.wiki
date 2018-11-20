@@ -39,7 +39,7 @@ Scrum incluye reuniones que planifican el sprint cuando éste empieza, reuniones
 
 
 ## Diagrama conceptual
-PABLO
+
 
 
 ## Preguntas de comprensión
