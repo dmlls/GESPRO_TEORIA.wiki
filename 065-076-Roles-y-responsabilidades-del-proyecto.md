@@ -51,31 +51,35 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 ## Preguntas de comprensión
 SEO
 * ¿Cuáles son las responsabilidades generales del Scrum Management?
-    -De management:
+
+-De management:
       + Equilibrio sistémico de la organización, coherencia del modelo y medios y formación.
 
-    -De procesos:
+-De procesos:
       +Configuración de Scrum, mejora continua y garantía de funcionamiento de Scrum.
 
-    -De producción:
+-De producción:
       + Producción, auto-organización y tecnología ágil.
 
 * ¿Cuáles son las responsabilidades del proyecto y con qué rol está asociada cada una?
-    -Garantía de funcionamiento de Scrum => rol específico: Scrum Master
 
-    -Garantía de gestión de producto => Product Owner
+-Garantía de funcionamiento de Scrum => rol específico: Scrum Master
 
-    -Auto-organización => Equipo
+-Garantía de gestión de producto => Product Owner
+
+-Auto-organización => Equipo
 
 * ¿Cuáles son los requisitos del desarrollo ágil?
+
 -La ingeniería software distingue dos áreas de requisitos que son los requisitos del sistema y los requisitos del software.
 
 * ¿Cuáles son los principales elementos de Scrum?
- Pila del producto (Product Backlog): Lista de funcionalidades que necesita el cliente.
 
- Pila del sprint (Sprint Backlog): Lista de tareas que se realizan en un sprint.
+- Pila del producto (Product Backlog): Lista de funcionalidades que necesita el cliente.
 
- Incremento: Parte del sistema desarrollada en un sprint.
+- Pila del sprint (Sprint Backlog): Lista de tareas que se realizan en un sprint.
+
+- Incremento: Parte del sistema desarrollada en un sprint.
 
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
