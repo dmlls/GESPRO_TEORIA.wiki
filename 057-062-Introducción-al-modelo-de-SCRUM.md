@@ -40,7 +40,7 @@ Scrum incluye reuniones que planifican el sprint cuando éste empieza, reuniones
 
 ## Diagrama conceptual
 
-
+![](https://github.com/dmlls/GESPRO_TEORIA/blob/master/DC2.5%20(1).png)
 
 ## Preguntas de comprensión
 - **Dentro de la metodología SCRUM, ¿cómo se lleva a cabo la revisión de las iteraciones?** La revisión de las iteraciones se realiza cada vez que finaliza una iteración (sprint). Además, en esta revisión participan todas las personas implicadas en el proyecto.
