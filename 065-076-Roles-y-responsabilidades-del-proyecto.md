@@ -1,7 +1,5 @@
 
 ## Resumen de contenidos
-LUIS
-No superar 300 palabras
 
 El grado de éxito de Scrum Management en una empresa no depende solo de los roles y las responsabilidades directamente relacionadas con la gestión de los proyectos (cliente y equipo).
 Las organizaciones son realidades sistémicas, inter-relacionadas, y aunque este libro cubre sólo el área de gestión de los proyectos, veremos los roles implicados directamente en la ejecución del proyecto o solución técnica, y el área directiva o de management de la organización.
