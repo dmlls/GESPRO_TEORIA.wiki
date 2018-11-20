@@ -37,9 +37,9 @@ Lo más habitual es que la garantía de funcionamiento de Scrum en el proyecto
 
 * **Pila de producto:** sirve para listar las características o funcionalidades del software a desarrollar, para priorizarlas de acuerdo a las necesidades del área de negocio.
 
-* **grupo de trabajo:** es un conjunto de personas que realizan un trabajo, con una asignación específica de tareas, responsabilidades y siguiendo un proceso o pautas de ejecución.
+* **Grupo de trabajo:** es un conjunto de personas que realizan un trabajo, con una asignación específica de tareas, responsabilidades y siguiendo un proceso o pautas de ejecución.
 
-* **Los operarios de una cadena:** forman un grupo de trabajo aunque tienen un jefe común, y trabajan en la misma organización, cada uno responde por su trabajo.
+* **Operarios de una cadena:** forman un grupo de trabajo aunque tienen un jefe común, y trabajan en la misma organización, cada uno responde por su trabajo.
 
 ## Diagrama conceptual
 SUÁREZ
@@ -51,30 +51,26 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 ## Preguntas de comprensión
 SEO
 * ¿Cuáles son las responsabilidades generales del Scrum Management?
-    
-De management:
+    -De management:
       + Equilibrio sistémico de la organización, coherencia del modelo y medios y formación.
 
-De procesos:
+    -De procesos:
       +Configuración de Scrum, mejora continua y garantía de funcionamiento de Scrum.
 
-De producción:
+    -De producción:
       + Producción, auto-organización y tecnología ágil.
 
 * ¿Cuáles son las responsabilidades del proyecto y con qué rol está asociada cada una?
-    
--Garantía de funcionamiento de Scrum => rol específico: Scrum Master
+    -Garantía de funcionamiento de Scrum => rol específico: Scrum Master
 
--Garantía de gestión de producto => Product Owner
+    -Garantía de gestión de producto => Product Owner
 
--Auto-organización => Equipo
+    -Auto-organización => Equipo
 
 * ¿Cuáles son los requisitos del desarrollo ágil?
-
-La ingeniería software distingue dos áreas de requisitos que son los requisitos del sistema y los requisitos del software.
+-La ingeniería software distingue dos áreas de requisitos que son los requisitos del sistema y los requisitos del software.
 
 * ¿Cuáles son los principales elementos de Scrum?
-
  Pila del producto (Product Backlog): Lista de funcionalidades que necesita el cliente.
 
  Pila del sprint (Sprint Backlog): Lista de tareas que se realizan en un sprint.
