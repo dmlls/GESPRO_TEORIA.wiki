@@ -3,8 +3,8 @@
 LUIS
 No superar 300 palabras
 
-El grado de éxito de Scrum Management en una empresa no depende sólo de los roles y las responsabilidades directamente relacionadas con la gestión de los proyectos (cliente y equipo).
-Las organizaciones son realidades sistémicas, inter-relacionadas, y aunque este libro cubre sólo el área de gestión de los proyectos, veremos los roles implicados directamente en la ejecución del proyecto o solución técnica, y el área directiva o de management de la organización.
+El grado de éxito de Scrum Management en una empresa no depende solo de los roles y las responsabilidades directamente relacionadas con la gestión de los proyectos (cliente y equipo).
+Las organizaciones son realidades sistémicas, inter-relacionadas, y aunque este libro cubre sólo el área de gestión de los proyectos, veremos los roles implicados directamente en la ejecución del proyecto o solución técnica, y el área directiva o de management de la organización.
 
 El conjunto de responsabilidades que se deben cubrir de forma coordinada y alineada con la visión de la organización, se clasifican en las tres categorías siguientes:
 
@@ -12,9 +12,17 @@ El conjunto de responsabilidades que se deben cubrir de forma coordinada y aline
 
 * De procesos
 
-* De producción
+* De producción
 
+Que las diferentes áreas de la empresa se encuentren comunicadas y alineadas con una visión común, coherente con un modelo de trabajo ágil, disponga de medios para el diseño de una implantación ágil adecuada a la empresa, mejora continua del modelo y formación a las personas, son responsabilidades de la organización.
 
+Los equipos que se aconsejan para poder realizar los desarrollos de proyecto Scrum están entre las 4 y las 8 personas, además de ello deberán tener un espíritu de colaboración y el de conseguir el mayor valor posible para la visión del cliente. Es un equipo multidisciplinario, en el que todos trabajan de forma conjunta para realizar cada sprint. 
+
+Lo más habitual es que la garantía de funcionamiento de Scrum en el proyecto se asigne:
+ 
+1. Al rol de un Team Leader, en equipos experimentados en trabajo ágil, en organizaciones que tienen ya una cierta experiencia con agilildad. 
+
+1. A un puesto específico para contar con esta garantía (Gestor de Scrum o Scrum Master), en equipos y organizaciones en fases tempranas de implementación de Scrum, sin experiencia previa en desarrollo ágil. 
 
 
 
