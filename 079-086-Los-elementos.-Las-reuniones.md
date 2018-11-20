@@ -3,7 +3,7 @@ MURILLO
 No superar 300 palabras
 
 ## Glosario de términos
-De 8 a 15 términos
+De 8 a 15 términos  
 DIEGO
 - **Planificación del sprint**
 - **Seguimiento del sprint**
