@@ -3,17 +3,17 @@ MURILLO
 No superar 300 palabras
 
 ## Glosario de términos
-DIEGO Y MIGUEL
 De 8 a 15 términos
-
+DIEGO
 - **Planificación del sprint**
 - **Seguimiento del sprint**
 - **Revisión del sprint**
 - **Pila del producto**
+
+MIGUEL
 - **Pila del sprint**
 - **Scrum Manager**
 - **Pizarra de trabajo**
-- **Reuniones**
 
 ## Diagrama conceptual
 SEO
