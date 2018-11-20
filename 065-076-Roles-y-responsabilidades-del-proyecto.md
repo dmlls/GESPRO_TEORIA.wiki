@@ -3,6 +3,21 @@
 LUIS
 No superar 300 palabras
 
+El grado de éxito de Scrum Management en una empresa no depende sólo de los roles y las responsabilidades directamente relacionadas con la gestión de los proyectos (cliente y equipo).
+Las organizaciones son realidades sistémicas, inter-relacionadas, y aunque este libro cubre sólo el área de gestión de los proyectos, veremos los roles implicados directamente en la ejecución del proyecto o solución técnica, y el área directiva o de management de la organización.
+
+El conjunto de responsabilidades que se deben cubrir de forma coordinada y alineada con la visión de la organización, se clasifican en las tres categorías siguientes:
+
+* De management
+
+* De procesos
+
+* De producción
+
+
+
+
+
 ## Glosario de términos
 * **Equilibrio sistémico de una organización:** es un elemento clave en la satisfacción, la identificación y el compromiso de los colaboradores de un proyecto. Sería lo que viene a ser el balance entre lo que toman y lo que entregan los distintos colaboradores que forman el proyecto.
 
