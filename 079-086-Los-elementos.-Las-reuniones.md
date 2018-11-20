@@ -6,12 +6,12 @@ No superar 300 palabras
 DIEGO Y MIGUEL
 De 8 a 15 términos
 
-- Planificación del sprint
-- Seguimiento del sprint
-- Revisión del sprint
-- Pila del producto
-- Pila del sprint
-- Scrum Manager
+- **Planificación del sprint**
+- **Seguimiento del sprint**
+- **Revisión del sprint**
+- **Pila del producto**
+- **Pila del sprint**
+- **Scrum Manager**
 
 ## Diagrama conceptual
 SEO
