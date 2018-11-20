@@ -12,8 +12,9 @@ DIEGO
 
 MIGUEL
 - **Pila del sprint**
-- **Scrum Manager**
+- **Scrum Manager**:es aquella persona perteneciente al equipo del proyecto responsable de asegurar que se cumplen las buenas prácticas y valores descritos en el modelo Scrum.
 - **Pizarra de trabajo**
+- **Reuniones**
 
 ## Diagrama conceptual
 SEO
