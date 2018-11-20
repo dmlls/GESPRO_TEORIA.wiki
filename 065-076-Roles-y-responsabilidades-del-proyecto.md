@@ -75,11 +75,11 @@ SEO
 
 * ¿Cuáles son los principales elementos de Scrum?
 
-- Pila del producto (Product Backlog): Lista de funcionalidades que necesita el cliente.
+-Pila del producto (Product Backlog): Lista de funcionalidades que necesita el cliente.
 
-- Pila del sprint (Sprint Backlog): Lista de tareas que se realizan en un sprint.
+-Pila del sprint (Sprint Backlog): Lista de tareas que se realizan en un sprint.
 
-- Incremento: Parte del sistema desarrollada en un sprint.
+-Incremento: Parte del sistema desarrollada en un sprint.
 
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
