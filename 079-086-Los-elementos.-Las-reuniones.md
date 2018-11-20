@@ -22,8 +22,7 @@ bubble.us
 Utiliza alguna heramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
 
 ## Preguntas de comprensión
-CUESTA
-Añade 1 a 5 preguntas de texto abierto
+* ¿Que requisitos existen en el desarrollo ágil? ¿Varían dependiendo de si se lleva a cabo una gestión ágil o tradicional?
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 LUIS
