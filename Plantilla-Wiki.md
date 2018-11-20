@@ -12,8 +12,8 @@ Añade 1 a 5 preguntas de texto abierto
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 
-- [Texto](url)
+- [Texto.](url)
 
 ## Enlaces externos a Agile Alliance:
 
-- [Texto](url)
+- [Texto.](url)
