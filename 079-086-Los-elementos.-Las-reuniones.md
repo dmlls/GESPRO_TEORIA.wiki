@@ -13,6 +13,7 @@ De 8 a 15 términos
 - **Pila del sprint**
 - **Scrum Manager**
 - **Pizarra de trabajo**
+- **Reuniones**
 
 ## Diagrama conceptual
 SEO
