@@ -44,7 +44,10 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 
 ## Preguntas de comprensión
 SEO
-Añade 1 a 5 preguntas de texto abierto
+* ¿Cuáles son las responsabilidades generales del Scrum Management?
+* ¿Cuáles son las responsabilidades del proyecto y con qué rol está asociada cada una?
+* ¿Cuáles son los requisitos del desarrollo ágil?
+* ¿Cuáles son los principales elementos de Scrum?
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 
