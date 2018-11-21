@@ -1,6 +1,21 @@
 ## Resumen de contenidos
-MURILLO
-No superar 300 palabras
+Scrum realiza el seguimiento y la gestión del proyecto a través de las tres reuniones que forman parte del modelo:
+
+**Planificación del sprint**: setoman como base las prioridades y necesidades de negocio del cliente, y se determina cuáles y cómo van a ser las funcionalidades que incorporará el producto tras el siguiente sprint. 
+Se divide en dos partes:
+ 
+Primera: 4 horas en las que se decide que elementos de la pila se van a implementar.
+
+Segunda: se desglosan los elementos para determinar las tareas necesarias, estimar esfuerzos 
+para cada tarea y su asignación al personal.
+
+No debe durar más de un día y sus características son: pre-condiciones, entradas y resultados.
+
+**Seguimiento del sprint**: reunión breve de 15 minutos en la que cada miembro del equipo dice las tareas en las que está trabajando, si se ha encontrado o prevé encontrarse con algún  impedimento, y actualiza sobre la pila del sprint las ya terminadas, o los tiempos de trabajo que les quedan.
+
+**Revisión del sprint**: Reunión realizada al final del sprint en la que, con una duración máxima de 4 horas, el equipo presenta al propietario del producto, clientes, usuarios, gestores… el incremento construido en el sprint.
+
+Desde la premisa de flexibilidad de Scrum Manager, se puede considerar también la realización de reuniones retrospectivas al final de cada sprint o cierto periodo de tiempo. Centrandose en el como se desarrolla el producto.
 
 ## Glosario de términos
 De 8 a 15 términos  
