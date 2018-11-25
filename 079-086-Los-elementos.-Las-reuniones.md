@@ -1,7 +1,7 @@
 ## Resumen de contenidos
 Scrum realiza el seguimiento y la gestión del proyecto a través de las tres reuniones que forman parte del modelo:
 
-**Planificación del sprint**: setoman como base las prioridades y necesidades de negocio del cliente, y se determina cuáles y cómo van a ser las funcionalidades que incorporará el producto tras el siguiente sprint. 
+**Planificación del sprint**: se toman como base las prioridades y necesidades de negocio del cliente, y se determina cuáles y cómo van a ser las funcionalidades que incorporará el producto tras el siguiente sprint. 
 Se divide en dos partes:
  
 Primera: 4 horas en las que se decide que elementos de la pila se van a implementar.
@@ -20,10 +20,13 @@ Desde la premisa de flexibilidad de Scrum Manager, se puede considerar también 
 ## Glosario de términos
 De 8 a 15 términos  
 DIEGO
-- **Planificación del sprint**
-- **Seguimiento del sprint**
-- **Revisión del sprint**
-- **Pila del producto**
+- **Planificación del sprint**: una de las reuniones que se realiza en un proyecto Scrum, con una duración máxima de 1 día. En ella se determinan las fucnionalidades a desarrollar en el sprint. El resultado de esta reunión es la pila de sprint.
+
+- **Seguimiento del sprint**: breve reunión diaria en la que el equipo revisa la evolución del sprint. Cada uno expone la tarea en la que ha estado trabajando, en cuál va a trabajar y si necesita algo para poderla realizar. Cada miembro actualiza la estimación de tiempo pendiente de sus tareas.
+
+- **Revisión del sprint**: una de las reuniones que se realiza en un proyecto Scrum, con una duración máxima de 4 horas. Muestra el incremento desarrollado a todas las personas implicadas en el proyecto.
+
+- **Pila del producto**:
 
 MIGUEL
 - **Pila del sprint**
