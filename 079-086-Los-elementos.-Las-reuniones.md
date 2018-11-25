@@ -26,7 +26,7 @@ DIEGO
 
 - **Revisión del sprint**: una de las reuniones que se realiza en un proyecto Scrum, con una duración máxima de 4 horas. Muestra el incremento desarrollado a todas las personas implicadas en el proyecto.
 
-- **Pila del producto**:
+- **Pila del producto**: lista de las características o funcionalidades del software a desarrollar, priorizadas de acuerdo a las necesidades del área de negocio.
 
 MIGUEL
 - **Pila del sprint**
