@@ -29,13 +29,13 @@ DIEGO
 - **Pila del producto**: lista de las características o funcionalidades del software a desarrollar, priorizadas de acuerdo a las necesidades del área de negocio.
 
 MIGUEL
-- **Pila del sprint**
+- **Pila del sprint**: Lista de tareas que va a realizar el equipo en una iteración, para construir un incremento. Descompone el proyecto en unidades de tamaño adecuado para determinar el avance a diario, e identificar riesgos y problemas sin necesidad de procesos complejos de gestión. 
 
 - **Scrum Manager**: Es aquella persona perteneciente al equipo del proyecto responsable de asegurar que se cumplen las buenas prácticas y valores descritos en el modelo Scrum.
 
-- **Pizarra de trabajo**
+- **Pizarra de trabajo**: Elemento físico de representación y organización de la pila del sprint. Se divide en distintas zonas donde apuntar los progresos de forma que el estado del sprint resulte claro con un solo vistazo.
 
-- **Reuniones**
+- **Reuniones**: Sincronización de distintas periodicidades de los miembros del equipo, en los que cada uno pone en común el trabajo que ha realizado hasta el momento, el que planea realizar a continuación y los problemas o impedimentos que se ha encontrado o espera encontrarse en su trabajo.
 
 ## Diagrama conceptual
 SEO
