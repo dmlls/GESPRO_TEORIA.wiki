@@ -53,6 +53,8 @@ LUIS
 
 - [Reuniones diarias](https://www.agilealliance.org/glossary/daily-meeting/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'daily*20meeting))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
 
+- [Pizarra de tareas](https://www.agilealliance.org/glossary/taskboard/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'task*20board))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
+
 ## Enlaces externos a Agile Alliance:
 
 - [¿Que es la pila del Sprint?](https://www.scrummanager.net/bok/index.php?title=Pila_del_sprint)
