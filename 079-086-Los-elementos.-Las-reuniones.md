@@ -49,8 +49,10 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 LUIS
-- [Texto.](url)
+
+
 
 ## Enlaces externos a Agile Alliance:
 
-- [Texto.](url)
+- [¿Que es la pila del Sprint?](https://www.scrummanager.net/bok/index.php?title=Pila_del_sprint)
+- [¿Que es el Scrum Manager?](http://www.scrummanager.com/index.php/es/acerca-de)
