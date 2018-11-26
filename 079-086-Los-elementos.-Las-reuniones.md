@@ -39,11 +39,7 @@ MIGUEL
 
 ## Diagrama conceptual
 SEO
-
-bubble.us
-
-Utiliza alguna heramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
-
+![](https://github.com/dmlls/GESPRO_TEORIA/blob/master/Untitled%20Diagram.png)
 ## Preguntas de comprensión
 * ¿Que requisitos existen en el desarrollo ágil? ¿Varían dependiendo de si se lleva a cabo una gestión ágil o tradicional?
 
