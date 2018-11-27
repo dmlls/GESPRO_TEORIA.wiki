@@ -40,7 +40,24 @@ De 8 a 15 términos
 SEO
 ![](https://github.com/dmlls/GESPRO_TEORIA/blob/master/Untitled%20Diagram.png)
 ## Preguntas de comprensión
-* ¿Que requisitos existen en el desarrollo ágil? ¿Varían dependiendo de si se lleva a cabo una gestión ágil o tradicional?
+- **¿Que requisitos existen durante el desarrollo ágil? ¿Varían dependiendo de si se lleva a cabo una gestión ágil o tradicional?**
+Durante el desarrollo de un proyecto, tanto si la gestión es ágil como clásica, podemos diferenciar dos tipos de requisitos:
+    - Requisitos del Sistema
+    - Requisitos del Software
+En cuanto a la responsabilidad de quién debe imponerlos, independientemente de si se trata de una gestión ágil o clásica, serán los clientes los que lleven este rol. Sin embargo, la forma en la que se llevan a cabo estos requisitos si que difiere dependiendo de la gestión empleada.
+
+- **¿Cómo registra los requisitos la metodología SCRUM?** 
+Scrum, aplicado al software, emplea dos formatos para registrar los requisitos:
+    * Pila del producto (Product Backlog): se sitúa en el área de necesidades de negocio desde el punto de vista del cliente. Es el área que en la ingeniería del software tradicional, cubren los requisitos del sistema o ConOps (Concept of Operations).
+    * Pila del sprint (Sprint Backlog): cubre la especificación de los requisitos de software necesarios para dar respuesta a las funcionalidades esperadas por el cliente.
+
+- **¿Cuantas reuniones forman parte de la metodología SCRUM para el correcto seguimiento y gestión de un proyecto? Indica brevemente que funciones se llevan a cabo en cada una.** 
+En total son 3 los tipos de reuniones ejecutadas:
+    * Planificación del sprint: reunión en la que se determina cuáles y cómo van a ser las funcionalidades que incorporará el producto tras
+el siguiente sprint.
+    * Seguimiento del sprint: reunión diaria breve, de no más de 15 minutos, en la que cada miembro del equipo dice las tareas en las que está trabajando, si se ha encontrado o prevé encontrarse con algún impedimento, y actualiza sobre la pila del sprint las ya terminadas, o los tiempos de trabajo que les quedan.
+    * Revisión del sprint: Reunión realizada al final del sprint en la que, con una duración máxima de 4 horas, el equipo
+presenta al propietario del producto, clientes, usuarios, gestores… el incremento construido en el sprint.
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 LUIS
