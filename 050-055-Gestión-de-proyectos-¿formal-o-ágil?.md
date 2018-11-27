@@ -68,8 +68,8 @@ Para elegir el estilo de gestión que más nos beneficia hay que tener en cuenta
 
 - [Gestión tradicional](https://www.agilealliance.org/resources/sessions/traditional-management-meets-21st-century/)
 
+- [El lado humano de la Agilidad](https://www.agilealliance.org/resources/books/human-side-agile-help-team-deliver/)
+
 ## Enlaces externos a Agile Alliance:
 
 - [¿Gestión de proyectos ágil o tradicional?](https://www.webyempresas.com/gestion-de-proyectos-agil-o-tradicional/)
-
-- [El lado humano de la Agilidad](https://www.agilealliance.org/resources/books/human-side-agile-help-team-deliver/)
