@@ -9,3 +9,5 @@
 - [079-086 Los elementos. Las reuniones](https://github.com/dmlls/GESPRO_TEORIA/wiki/079-086-Los-elementos.-Las-reuniones)
 
 - [100-105 Medición: usos y herramientas](https://github.com/dmlls/GESPRO_TEORIA/wiki/100-105-Medici%C3%B3n:-usos-y-herramientas)
+
+- [109-116 Kanban](https://github.com/dmlls/GESPRO_TEORIA/wiki/109-116-Kanban)
