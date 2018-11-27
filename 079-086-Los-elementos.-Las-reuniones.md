@@ -19,7 +19,7 @@ Desde la premisa de flexibilidad de Scrum Manager, se puede considerar también 
 
 ## Glosario de términos
 De 8 a 15 términos  
-DIEGO
+
 - **Planificación del sprint**: una de las reuniones que se realiza en un proyecto Scrum, con una duración máxima de 1 día. En ella se determinan las fucnionalidades a desarrollar en el sprint. El resultado de esta reunión es la pila de sprint.
 
 - **Seguimiento del sprint**: breve reunión diaria en la que el equipo revisa la evolución del sprint. Cada uno expone la tarea en la que ha estado trabajando, en cuál va a trabajar y si necesita algo para poderla realizar. Cada miembro actualiza la estimación de tiempo pendiente de sus tareas.
@@ -28,7 +28,6 @@ DIEGO
 
 - **Pila del producto**: lista de las características o funcionalidades del software a desarrollar, priorizadas de acuerdo a las necesidades del área de negocio.
 
-MIGUEL
 - **Pila del sprint**: Lista de tareas que va a realizar el equipo en una iteración, para construir un incremento. Descompone el proyecto en unidades de tamaño adecuado para determinar el avance a diario, e identificar riesgos y problemas sin necesidad de procesos complejos de gestión. 
 
 - **Scrum Manager**: Es aquella persona perteneciente al equipo del proyecto responsable de asegurar que se cumplen las buenas prácticas y valores descritos en el modelo Scrum.
