@@ -42,11 +42,7 @@ Lo más habitual es que la garantía de funcionamiento de Scrum en el proyecto
 * **Operarios de una cadena:** forman un grupo de trabajo aunque tienen un jefe común, y trabajan en la misma organización, cada uno responde por su trabajo.
 
 ## Diagrama conceptual
-SUÁREZ
-
-bubble.us
-
-Utiliza alguna heramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
+https://github.com/dmlls/GESPRO_TEORIA/blob/master/Scrum.PNG
 
 ## Preguntas de comprensión
 SEO
