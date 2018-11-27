@@ -16,8 +16,4 @@ SEO
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 
-- [Texto.](url)
-
-## Enlaces externos a Agile Alliance:
-
-- [Texto.](url)
+- [GRAFICO DE PRODUCTO](https://www.agilealliance.org/glossary/burndown-chart/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'burndown*20chart))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
