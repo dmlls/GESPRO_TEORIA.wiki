@@ -24,21 +24,21 @@ Los escenarios en los que mueven las empresas actuales distan mucho de aquellos 
 
 * **Difusión y transferencia del conocimiento:** todos los equipos comparten sus conocimientos para un mejor trabajo general.
 
-* **Valor:** La gestión ágil se necesita en los mercados rápidos.Su objetivo es dar el mayor valor posible al producto.
+* **Valor:** La gestión ágil se necesita en los mercados rápidos.Su objetivo es dar el mayor valor posible al producto.
 
-* **Reducción del tiempo de salida al mercado:** Este tiempo es un factor competitivo clave en determinados sectores.
+* **Reducción del tiempo de salida al mercado:** Este tiempo es un factor competitivo clave en determinados sectores.
 
 * **Agilidad:** Capacidad para producir partes completas del producto en periodos breves de tiempo
 
-* **Flexibilidad:** Capacidad para adaptar la forma y el curso del desarrollo a las características del proyecto, y a la evolución de los requisitos.
+* **Flexibilidad:** Capacidad para adaptar la forma y el curso del desarrollo a las características del proyecto, y a la evolución de los requisitos.
 
-* **AUP:** Agile Unified Process es una versión simplificada de Rational Unified Process, desarrollada por Scott Amber.
+* **AUP:** Agile Unified Process es una versión simplificada de Rational Unified Process, desarrollada por Scott Amber.
 
-* **SCRUM:** Se basa en el principio ágil de desarrollo iterativo e incremental.
+* **SCRUM:** Se basa en el principio ágil de desarrollo iterativo e incremental.
 
-* **ASD:** Adaptive Software Development es el modelo de implementación de patrones ágiles para de- sarrollo de software, diseñado por Jim Highsmith, que materializa las fases de la gestión ágil 
+* **ASD:** Adaptive Software Development es el modelo de implementación de patrones ágiles para de- sarrollo de software, diseñado por Jim Highsmith, que materializa las fases de la gestión ágil 
 
-* **DSDM:** es el acrónimo que dá nombre a un modelo de procesos para desarrollo de sistemas de software, concebido por el DSDM Consortium.
+* **DSDM:** es el acrónimo que dá nombre a un modelo de procesos para desarrollo de sistemas de software, concebido por el DSDM Consortium.
 
 ## Diagrama conceptual
 
@@ -49,11 +49,29 @@ Los escenarios en los que mueven las empresas actuales distan mucho de aquellos 
 
 - ¿Campos de scrum vs modelo clásico de desarrollo?
 
+No lo realizan equipos diferentes especializados. Es un equipo único, formado por personas muy competentes, con perfiles y conocimientos que cubren las disciplinas necesarias para llevar a cabo el trabajo.
+No hay fases. En realidad las fases pasan a ser tareas que se ejecutan cuando se necesitan. No se hace primero el diseño del concepto o los requisitos, más tarde el análisis, luego el desarrollo, etc.
+
+
 - ¿Características del campo scrum?
+
+Las características “ambientales” en las empresas que desarrollan los nuevos productos con modelos de gestión ágil son:
+1. Incertidumbre consustancial al entorno y la cultura de la organización.
+1. Equipos auto-organizados.
+1. Control sutil.
+1. Difusión y transferencia del conocimiento.
 
 - ¿Cuales son los objetivos de la gestión ágil?
 
+La gestión ágil tiene como objetivos: valor, reducción del tiempo de desarrollo, agilidad, flexibilidad y fiabilidad.
+
 - ¿Cuales son las fases del ciclo de desarrollo ágil? 
+
+Los ciclos breves de desarrollo, se denominan iteraciones y se realizan hasta que se decide no evolucionar más el producto.
+Este esquema está formado por cinco fases:
+1.- Concepto
+2.- Especulación 3.- Exploración 4.- Revisión
+5.- Cierre
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 
@@ -70,4 +88,3 @@ Los escenarios en los que mueven las empresas actuales distan mucho de aquellos 
 [Ciclo de vida en cascada de las metodologías ágiles](https://www.viewnext.com/el-ciclo-de-vida-de-las-metodologias-agiles-de-desarrollo/)
 
 [El New New Product Developement Game usando Scrum](https://www.scrum.org/resources/blog/new-new-product-development-game-using-scrum)
-
