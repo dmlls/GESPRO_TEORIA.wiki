@@ -20,8 +20,7 @@ Para evitar en estos casos las discusiones dila- tadas que no terminan de dar co
 
 * Avance ideal del sprint: Esta representado por la diagonal que reduce el esfuerzo pendiente de forma continua.
 
-* 
-
+* Product backlog: La pila del producto es la lista ordenada de todo aquello que el propietario de producto cree que necesita el producto.
 
 
 
