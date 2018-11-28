@@ -66,8 +66,17 @@ Scrum Manager es un modelo general de gestión de entornos de producción basado
 
 ## Preguntas de comprensión
 - ¿El modelo predictivo es el único posible?
+
 - ¿Los criterios para determinar el exito solo pueden ser el cumplimiento de fechas y costes?
+Hay que tener en cuenta muchos mas criterios, como son:
+1. Ingeniería del software.
+1. Gestión predictiva de proyectos.
+1. Producción basada en procesos.
+
+
 - ¿Cuál es la base del importante del manifiesto?
+Valorar más a los individuos y su interacción que a los procesos y a las herramientas.
+
 - ¿A que nos referimos cuando hablamos de proyectos predictiva?
 
 
