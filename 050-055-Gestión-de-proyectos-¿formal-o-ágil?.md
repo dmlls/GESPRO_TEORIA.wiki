@@ -56,11 +56,29 @@ Para elegir el estilo de gestión que más nos beneficia hay que tener en cuenta
 
 * ¿Ágil, clásica, predictiva …?
 
+Al surgir en los 80 una nueva forma de gestionar proyectos, se hizo necesario añadir un “apellido” al término “gestión de proyectos” para matizar si se refiere a la nueva o a la de siempre.
+La nueva, al autodenominarse ágil, obligó a dar un apellido al modelo de gestión de proyectos que hasta entonces, por único, no lo había nece- sitado.
+En algunos ámbitos, hay cierta rivalidad acadé- mica o profesional entre defensores de uno y otro modelo. Preferimos por tanto no emplear el término “pesado” que puede aportar connota- ciones peyorativas.
+También preferimos no emplear “adaptativa” y usar en su lugar “adaptable”, para evitar un anglicismo innecesario.
+
 * ¿Hay otras premisas?
+
+Las dos premisas que cimentan el desarrollo de la gestión de proyectos:
+1. Todos los proyectos comparten idénticos patrones de ejecución.
+1. El objetivo es conseguir el producto definido en costes y fechas.
 
 * ¿Características de la gestión de proyectos predictiva?
 
+Las dos premisas que sobre las que se cimenta el desarrollo de la gestión de proyectos:
+1. Todos los proyectos comparten idénticos
+patrones de ejecución.
+1. El objetivo es conseguir el producto definido
+en costes y fechas.
+
 * ¿Cuándo y por qué emplear uno u otro estilo de gestión?
+
+Para obtener los mayores beneficios que cada estilo de gestión puede ofrecer, éste tiene que ser compatible no sólo con las características del proyecto, sino también con las de la organización que las va a aplicar.
+
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 
