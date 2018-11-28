@@ -6,21 +6,27 @@ GONZALO CUESTA
 De 8 a 15 términos  
 LUIS y SUÁREZ
 
-* Grafico de producto: En inglés: gráfico “burn-up”.
+* **Gráfico de producto:** En inglés: gráfico “burn-up”.
 Es una herramienta de planificación y seguimiento del propietario del producto, que muestra de un vistazo, en un gráfico muy simple el plan general de desarrollo del producto, y la traza de su evolución.
 
-* Gráfico de avance: monitorización del sprint
+* **Gráfico de avance:** monitorización del sprint
 También se suele emplear la denominación inglesa: gráfico “burn-down”.
-Es el gráfico que actualiza el equipo en las reuniones de seguimiento del sprint, para com- probar el ritmo de avance, y detectar desde el primer momento si es el previsto, o se puede ver comprometida la entrega prevista al final de sprint.
+Es el gráfico que actualiza el equipo en las reuniones de seguimiento del sprint, para comprobar el ritmo de avance, y detectar desde el primer momento si es el previsto, o se puede ver comprometida la entrega prevista al final de sprint.
 
-* Estimación de póquer: Es una práctica ágil, útil para conducir las reuniones en las que se estima el esfuerzo y la duración de tareas.
-Para evitar en estos casos las discusiones dila- tadas que no terminan de dar conclusiones con- cretas, James Grening ideó este juego de plani- ficación como ayuda para conducir la reunión.
+* **Estimación de póquer:** Es una práctica ágil, útil para conducir las reuniones en las que se estima el esfuerzo y la duración de tareas.
+Para evitar en estos casos las discusiones dilatadas que no terminan de dar conclusiones concretas, James Grening ideó este juego de planificación como ayuda para conducir la reunión.
 
-* Variante, sucesión de Fibonacci: Basado en el hecho de que al aumentar el tama- ño de las tareas, aumenta también el margen de error, se ha desarrollado una variante que con- siste en emplear sólo números de la sucesión de Fibonacci para realizar las estimaciones,
+* **Variante, sucesión de Fibonacci:** Basado en el hecho de que al aumentar el tamaño de las tareas, aumenta también el margen de error, se ha desarrollado una variante que consiste en emplear sólo números de la sucesión de Fibonacci para realizar las estimaciones,
 
-* Avance ideal del sprint: Esta representado por la diagonal que reduce el esfuerzo pendiente de forma continua.
+* **Avance ideal del sprint:** Esta representado por la diagonal que reduce el esfuerzo pendiente de forma continua.
 
-* Product backlog: La pila del producto es la lista ordenada de todo aquello que el propietario de producto cree que necesita el producto.
+* **Product backlog:** La pila del producto es la lista ordenada de todo aquello que el propietario de producto cree que necesita el producto.
+
+* **Variantes en la estimación de poker:**
+1. Natural: los participantes pueden estimar el esfuerzo con la cifra exacta que crean más adecuada.
+1. Fibonacci: las estimaciones solo se pueden realizar empleando números de la sucesión de Fibonacci.
+
+
 
 
 
