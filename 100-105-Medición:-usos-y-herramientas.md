@@ -1,7 +1,13 @@
 ## Resumen de contenidos
-No superar 300 palabras  
-GONZALO CUESTA
-
+A lo largo de este temario se estudian las siguientes herramientas de medición:
+* **Gráfico de producto o burn-up**: muestra en un vistazo el plan general de desarrollo del producto. A partir de la velocidad del equipo y las estimaciones de trabajo previstas en la pila del producto, representa las fechas o sprints en los que previsiblemente se irán terminando las diferentes versiones. 
+* **Gráfico de avance o burn-down**: herramienta ágil que monitoriza el ritmo de trabajo (normalmente de un sprint). En el eje vertical de un diagrama cartesiano representa el trabajo pendiente a lo largo del tiempo del sprint (eje horizontal). Las desviaciones sobre, o bajo la línea diagonal que representaría el avance ideal del sprint alertan de forma temprana de desviaciones sobre el ritmo de desarrollo previsto. 
+* **Estimación de póker**: práctica ágil para reducir las dificultades habituales en las reuniones de trabajo para planificación por juicio de expertos. En ella los participantes emplean un juego de cartas para concretar las unidades de esfuerzo que estiman para cada tarea.
+De esta herramienta existen dos variantes:
+    * **Natural**: los participantes pueden estimar el esfuerzo con la cifra exacta que crean más adecuada.
+    * **Fibonacci**: las estimaciones solo se pueden realizar empleando números de la sucesión de Fibonacci.
+En cada caso, el juego de cartas empleado tiene
+la numeración apropiada.
 ## Glosario de términos
 
 * **Gráfico de producto:** En inglés: gráfico “burn-up”.
