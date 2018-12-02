@@ -3,8 +3,6 @@ No superar 300 palabras
 GONZALO CUESTA
 
 ## Glosario de términos
-De 8 a 15 términos  
-LUIS y SUÁREZ
 
 * **Gráfico de producto:** En inglés: gráfico “burn-up”.
 Es una herramienta de planificación y seguimiento del propietario del producto, que muestra de un vistazo, en un gráfico muy simple el plan general de desarrollo del producto, y la traza de su evolución.
