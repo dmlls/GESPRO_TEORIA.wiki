@@ -38,11 +38,11 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 MIGUEL
 
 ## Preguntas de comprensión
-# **¿Cuáles son las tres principales herramientas de medición en SCRUM?**
+### **¿Cuáles son las tres principales herramientas de medición en SCRUM?**
 
 -Las principales herramientas de medición que SCRUM utiliza son el gráfico de producto o burn-up, el gráfico de avance o burn-down y la estimación póker.
 
-# **¿Cuáles son las diferencias entre estas tres herramientas?**
+### **¿Cuáles son las diferencias entre estas tres herramientas?**
 
 -El gráfico de producto muestra en un vistazo el plan general de desarrollo del producto.
 
