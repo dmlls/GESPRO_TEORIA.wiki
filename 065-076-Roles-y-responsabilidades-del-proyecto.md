@@ -45,7 +45,7 @@ Lo más habitual es que la garantía de funcionamiento de Scrum en el proyecto
 ![](https://github.com/dmlls/GESPRO_TEORIA/blob/master/Scrum.PNG)
 
 ## Preguntas de comprensión
-SEO
+
 * **¿Cuáles son las responsabilidades generales del Scrum Management?**
 
     - De management:
