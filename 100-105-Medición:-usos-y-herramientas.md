@@ -48,11 +48,11 @@ Para evitar en estos casos las discusiones dilatadas que no terminan de dar conc
 
 ### **¿Cuáles son las diferencias entre estas tres herramientas?**
 
--El gráfico de producto muestra en un vistazo el plan general de desarrollo del producto.
+- El gráfico de producto muestra en un vistazo el plan general de desarrollo del producto.
 
--El gráfico de avance es una herramienta ágil que monitoriza el ritmo de trabajo (normalmente de un sprint).
+- El gráfico de avance es una herramienta ágil que monitoriza el ritmo de trabajo (normalmente de un sprint).
 
--La estimación de póker es una práctica ágil para reducir las dificultades habituales en las reuniones de trabajo para planificación por juicio de expertos.
+- La estimación de póker es una práctica ágil para reducir las dificultades habituales en las reuniones de trabajo para planificación por juicio de expertos.
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 
