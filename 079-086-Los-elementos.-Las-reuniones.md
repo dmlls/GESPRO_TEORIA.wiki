@@ -37,8 +37,8 @@ De 8 a 15 términos
 - **Reuniones**: Sincronización de distintas periodicidades de los miembros del equipo, en los que cada uno pone en común el trabajo que ha realizado hasta el momento, el que planea realizar a continuación y los problemas o impedimentos que se ha encontrado o espera encontrarse en su trabajo.
 
 ## Diagrama conceptual
-SEO
 ![](https://github.com/dmlls/GESPRO_TEORIA/blob/master/Untitled%20Diagram.png)
+
 ## Preguntas de comprensión
 - **¿Que requisitos existen durante el desarrollo ágil? ¿Varían dependiendo de si se lleva a cabo una gestión ágil o tradicional?**
 Durante el desarrollo de un proyecto, tanto si la gestión es ágil como clásica, podemos diferenciar dos tipos de requisitos:
